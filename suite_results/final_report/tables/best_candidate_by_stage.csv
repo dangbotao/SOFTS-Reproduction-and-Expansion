@@ -1,0 +1,12 @@
+stage_order,stage,stage_desc,scheme_key,scheme_label,short,completed_tasks,expected_tasks,avg_mse,avg_mae,avg_rel_mse_improvement,avg_rel_mae_improvement,win_rate,seed_std,accepted
+1,Stage2 smoke,初始二阶段 smoke,decomp_gated,Decomposition + Gated-STAR,Decomp + Gated,4,4,0.4151719835464532,0.42727014676799474,0.0066194485003266985,0.004838227103700481,0.5,0.0,False
+2,Linear smoke,线性趋势分支 smoke,decomp_linear_trend,Decomposition + Linear Trend,Linear trend,4,4,0.41207709152453814,0.4235450419123087,0.015122404878837894,0.013821940544023506,0.25,0.0,False
+3,ETTh2 multiseed,ETTh2 长预测多 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,3,3,0.37990751415238266,0.4212709082123602,0.09071627071827382,0.0526106560153007,1.0,0.015746870715532664,True
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+5,Search v2 multiseed,k25/k49/seasonal 多 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,12,12,0.4142486115410154,0.42509251485706845,0.008764369245822466,0.007714350970369606,0.3333333333333333,0.004237164319883122,False
+6,Kernel single,k49/k97 单 seed,decomp_linear_trend,Decomposition + Linear Trend,Linear trend,4,4,0.41207709152453814,0.4235450419123087,0.015122404878837894,0.013821940544023506,0.25,0.0,False
+7,Kernel k97 multiseed,k97 多 seed,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,12,12,0.41483847934393225,0.4265878456758889,0.007209713702622793,0.004640628478803023,0.5,0.004743415089064627,False
+8,Multi-kernel single,多核分解单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+9,Residual single,残差预测融合单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+10,Residual multiseed,残差预测融合多 seed,decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,Residual linear gated,12,12,0.41706883624780694,0.42800575519662293,0.0022700440717926553,0.001335745871383745,0.6666666666666666,0.0061949496095574565,True
+11,Focused full,最终 focused full subset,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,24,24,0.43125945281734146,0.44120126213744204,0.026520101125780737,0.019625685085780508,0.5416666666666666,0.01261452162632101,False

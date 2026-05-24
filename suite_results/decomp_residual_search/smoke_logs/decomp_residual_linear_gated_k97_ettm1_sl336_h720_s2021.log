@@ -1,0 +1,56 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm1_336_720', model='SOFTS', data='ETTm1', root_path='./dataset/ETT-small/', data_path='ETTm1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=97, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_residual_linear_gated_k97', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', moving_avg_kernels='25,49,97', trend_branch_mode='linear', branch_fusion='gated', forecast_fusion_mode='static_residual', forecast_fusion_init=-1.0, collect_diagnostics=True, num_workers=0, itr=1, train_epochs=1, batch_size=16, patience=1, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=False, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\decomp_residual_search\\smoke_metrics\\decomp_residual_linear_gated_k97_ettm1_sl336_h720_s2021.json')
+Use CPU
+>>>>>>>start training : long_softs_ettm1_ettm1336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_scdecompresidu_sd2021_h6a6f7c4cdd>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33505
+val 10801
+test 10801
+	iters: 100, epoch: 1 | loss: 0.5048824
+	speed: 0.0221s/iter; left time: 44.2091s
+	iters: 200, epoch: 1 | loss: 0.4099906
+	speed: 0.0161s/iter; left time: 30.5913s
+	iters: 300, epoch: 1 | loss: 0.4173386
+	speed: 0.0161s/iter; left time: 28.9681s
+	iters: 400, epoch: 1 | loss: 0.3983173
+	speed: 0.0162s/iter; left time: 27.4774s
+	iters: 500, epoch: 1 | loss: 0.4548008
+	speed: 0.0162s/iter; left time: 25.8204s
+	iters: 600, epoch: 1 | loss: 0.4496101
+	speed: 0.0161s/iter; left time: 24.0289s
+	iters: 700, epoch: 1 | loss: 0.3850596
+	speed: 0.0160s/iter; left time: 22.3082s
+	iters: 800, epoch: 1 | loss: 0.4330258
+	speed: 0.0161s/iter; left time: 20.8647s
+	iters: 900, epoch: 1 | loss: 0.4545899
+	speed: 0.0161s/iter; left time: 19.2354s
+	iters: 1000, epoch: 1 | loss: 0.4056287
+	speed: 0.0161s/iter; left time: 17.6433s
+	iters: 1100, epoch: 1 | loss: 0.4765877
+	speed: 0.0159s/iter; left time: 15.8158s
+	iters: 1200, epoch: 1 | loss: 0.4283641
+	speed: 0.0160s/iter; left time: 14.3764s
+	iters: 1300, epoch: 1 | loss: 0.3355597
+	speed: 0.0161s/iter; left time: 12.8285s
+	iters: 1400, epoch: 1 | loss: 0.3535534
+	speed: 0.0159s/iter; left time: 11.0972s
+	iters: 1500, epoch: 1 | loss: 0.3404488
+	speed: 0.0161s/iter; left time: 9.5931s
+	iters: 1600, epoch: 1 | loss: 0.3501222
+	speed: 0.0162s/iter; left time: 8.0557s
+	iters: 1700, epoch: 1 | loss: 0.3947417
+	speed: 0.0162s/iter; left time: 6.4081s
+	iters: 1800, epoch: 1 | loss: 0.3153028
+	speed: 0.0159s/iter; left time: 4.7071s
+	iters: 1900, epoch: 1 | loss: 0.4098599
+	speed: 0.0161s/iter; left time: 3.1581s
+	iters: 2000, epoch: 1 | loss: 0.3245547
+	speed: 0.0163s/iter; left time: 1.5638s
+Epoch: 1 cost time: 33.713035106658936
+Epoch: 1, Steps: 2095 | Train Loss: 0.4065986 Vali Loss: 0.9751097 Test Loss: 0.4509481
+Validation loss decreased (inf --> 0.975110).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_softs_ettm1_ettm1336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_scdecompresidu_sd2021_h6a6f7c4cdd<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 10801
+mse:0.4509481437923003, mae:0.4449278597323588
+D:\anaconda3\python.exe -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --task_name long_term_forecast --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm1.csv --model_id ETTm1_96_720 --model SOFTS --data ETTm1 --features M --seq_len 96 --pred_len 720 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --batch_size 16 --learning_rate 0.0003 --train_epochs 50 --lradj cosine --des Exp --itr 1 --model_id ETTm1_336_720 --seq_len 336 --label_len 48 --pred_len 720 --train_epochs 1 --patience 1 --num_workers 0 --scheme_name decomp_residual_linear_gated_k97 --decomposition_mode moving_avg --moving_avg 97 --trend_branch_mode linear --gate_mode vector --branch_fusion gated --forecast_fusion_mode static_residual --forecast_fusion_init -1.0 --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\decomp_residual_search\smoke_metrics\decomp_residual_linear_gated_k97_ettm1_sl336_h720_s2021.json" --collect_diagnostics
+

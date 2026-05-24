@@ -1,0 +1,36 @@
+{
+  "suite": "ett_stage2",
+  "phase": "smoke",
+  "generated_at": "2026-05-07T05:10:24Z",
+  "completed_specs": 24,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_residual_linear_gated",
+      "scheme_label": "Decomp Residual-Blend Linear Gated",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.41706883624780694,
+      "avg_mae": 0.42800575519662293,
+      "avg_rel_mse_improvement": 0.0022700440717926553,
+      "avg_rel_mae_improvement": 0.001335745871383745,
+      "win_rate": 0.6666666666666666,
+      "seed_std": 0.0061949496095574565,
+      "accepted": true
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.4178589289053627,
+      "avg_mae": 0.4286342211868493,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm2_96_96', model='SOFTS', data='ETTm2', root_path='./dataset/ETT-small/', data_path='ETTm2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='gated_star', embedding_mode='single', patch_sizes='', gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\gated_star_ettm2_h96_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_ettm2_ettm29696_fm_sl96_ll48_pl96_dm256_el2_imstar_spstocha_scgatedstar_sd2022_h15c9e46c36>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 34369
+val 11425
+test 11425
+	iters: 100, epoch: 1 | loss: 0.3134255
+	speed: 0.0905s/iter; left time: 1937.7072s
+	iters: 200, epoch: 1 | loss: 0.1983216
+	speed: 0.0069s/iter; left time: 146.9954s
+	iters: 300, epoch: 1 | loss: 0.1254745
+	speed: 0.0073s/iter; left time: 154.8008s
+	iters: 400, epoch: 1 | loss: 0.2454442
+	speed: 0.0071s/iter; left time: 150.2755s
+	iters: 500, epoch: 1 | loss: 0.1019816
+	speed: 0.0069s/iter; left time: 144.2623s
+	iters: 600, epoch: 1 | loss: 0.1708333
+	speed: 0.0076s/iter; left time: 159.0436s
+	iters: 700, epoch: 1 | loss: 0.3126842
+	speed: 0.0073s/iter; left time: 150.8581s
+	iters: 800, epoch: 1 | loss: 0.3778217
+	speed: 0.0073s/iter; left time: 151.9424s
+	iters: 900, epoch: 1 | loss: 0.3864142
+	speed: 0.0072s/iter; left time: 148.1537s
+	iters: 1000, epoch: 1 | loss: 0.1078772
+	speed: 0.0070s/iter; left time: 143.4020s
+Epoch: 1 cost time: 15.904935598373413
+Epoch: 1, Steps: 1075 | Train Loss: 0.2266439 Vali Loss: 0.1308873 Test Loss: 0.1792542
+Validation loss decreased (inf --> 0.130887).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.0977798
+	speed: 0.2708s/iter; left time: 5504.9615s
+	iters: 200, epoch: 2 | loss: 0.1728562
+	speed: 0.0074s/iter; left time: 150.2539s
+	iters: 300, epoch: 2 | loss: 0.1268401
+	speed: 0.0068s/iter; left time: 137.3521s
+	iters: 400, epoch: 2 | loss: 0.1167763
+	speed: 0.0073s/iter; left time: 145.9407s
+	iters: 500, epoch: 2 | loss: 0.1602850
+	speed: 0.0076s/iter; left time: 151.3043s
+	iters: 600, epoch: 2 | loss: 0.2818901
+	speed: 0.0079s/iter; left time: 156.7623s
+	iters: 700, epoch: 2 | loss: 0.1826578
+	speed: 0.0070s/iter; left time: 137.9212s
+	iters: 800, epoch: 2 | loss: 0.1621757
+	speed: 0.0074s/iter; left time: 144.9572s
+	iters: 900, epoch: 2 | loss: 0.1827098
+	speed: 0.0071s/iter; left time: 139.1652s
+	iters: 1000, epoch: 2 | loss: 0.1701058
+	speed: 0.0077s/iter; left time: 149.7706s
+Epoch: 2 cost time: 15.730818510055542
+Epoch: 2, Steps: 1075 | Train Loss: 0.1970662 Vali Loss: 0.1352379 Test Loss: 0.1798681
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.1141447
+	speed: 0.2697s/iter; left time: 5192.5381s
+	iters: 200, epoch: 3 | loss: 0.1607083
+	speed: 0.0068s/iter; left time: 131.1000s
+	iters: 300, epoch: 3 | loss: 0.1827464
+	speed: 0.0074s/iter; left time: 141.7645s
+	iters: 400, epoch: 3 | loss: 0.1215224
+	speed: 0.0072s/iter; left time: 136.9181s
+	iters: 500, epoch: 3 | loss: 0.1088726
+	speed: 0.0069s/iter; left time: 130.8009s
+	iters: 600, epoch: 3 | loss: 0.1289593
+	speed: 0.0073s/iter; left time: 137.0822s
+	iters: 700, epoch: 3 | loss: 0.1625788
+	speed: 0.0071s/iter; left time: 132.4510s
+	iters: 800, epoch: 3 | loss: 0.1099238
+	speed: 0.0072s/iter; left time: 133.5813s
+	iters: 900, epoch: 3 | loss: 0.1193946
+	speed: 0.0074s/iter; left time: 136.3100s
+	iters: 1000, epoch: 3 | loss: 0.1518782
+	speed: 0.0072s/iter; left time: 132.4216s
+Epoch: 3 cost time: 15.59423041343689
+Epoch: 3, Steps: 1075 | Train Loss: 0.1816539 Vali Loss: 0.1322596 Test Loss: 0.1790687
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.1556097
+	speed: 0.2716s/iter; left time: 4937.3252s
+	iters: 200, epoch: 4 | loss: 0.1404171
+	speed: 0.0071s/iter; left time: 128.6312s
+	iters: 300, epoch: 4 | loss: 0.2567351
+	speed: 0.0069s/iter; left time: 123.9890s
+	iters: 400, epoch: 4 | loss: 0.1435690
+	speed: 0.0069s/iter; left time: 124.1685s
+	iters: 500, epoch: 4 | loss: 0.2245829
+	speed: 0.0072s/iter; left time: 128.8188s
+	iters: 600, epoch: 4 | loss: 0.1465931
+	speed: 0.0072s/iter; left time: 126.5599s
+	iters: 700, epoch: 4 | loss: 0.1187755
+	speed: 0.0068s/iter; left time: 118.8372s
+	iters: 800, epoch: 4 | loss: 0.3283792
+	speed: 0.0074s/iter; left time: 129.3175s
+	iters: 900, epoch: 4 | loss: 0.1145422
+	speed: 0.0071s/iter; left time: 122.9384s
+	iters: 1000, epoch: 4 | loss: 0.0994186
+	speed: 0.0069s/iter; left time: 118.9900s
+Epoch: 4 cost time: 15.53941559791565
+Epoch: 4, Steps: 1075 | Train Loss: 0.1673426 Vali Loss: 0.1357015 Test Loss: 0.1851109
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_ettm2_ettm29696_fm_sl96_ll48_pl96_dm256_el2_imstar_spstocha_scgatedstar_sd2022_h15c9e46c36<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11425
+mse:0.17925418242062208, mae:0.26179857997847333
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm2.csv --model_id ETTm2_96_96 --model SOFTS --data ETTm2 --features M --seq_len 96 --pred_len 96 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name gated_star --gate_mode vector --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\gated_star_ettm2_h96_s2022.json"
+

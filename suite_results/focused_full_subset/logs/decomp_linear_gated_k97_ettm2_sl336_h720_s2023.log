@@ -1,0 +1,132 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm2_336_720', model='SOFTS', data='ETTm2', root_path='./dataset/ETT-small/', data_path='ETTm2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=2, d_layers=1, d_ff=128, moving_avg=97, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_linear_gated_k97', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', moving_avg_kernels='25,49,97', trend_branch_mode='linear', branch_fusion='gated', forecast_fusion_mode='none', forecast_fusion_init=-2.0, collect_diagnostics=True, num_workers=0, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\focused_full_subset\\metrics\\decomp_linear_gated_k97_ettm2_sl336_h720_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_ettm2_ettm2336720_fm_sl336_ll48_pl720_dm256_el2_imstar_spstocha_scdecomplinear_sd2023_h745dee9ca7>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33505
+val 10801
+test 10801
+	iters: 100, epoch: 1 | loss: 0.3956821
+	speed: 0.0200s/iter; left time: 417.8930s
+	iters: 200, epoch: 1 | loss: 0.3928489
+	speed: 0.0099s/iter; left time: 206.2188s
+	iters: 300, epoch: 1 | loss: 0.6470779
+	speed: 0.0096s/iter; left time: 198.2093s
+	iters: 400, epoch: 1 | loss: 0.4122849
+	speed: 0.0096s/iter; left time: 198.3921s
+	iters: 500, epoch: 1 | loss: 0.4424489
+	speed: 0.0096s/iter; left time: 197.2626s
+	iters: 600, epoch: 1 | loss: 0.8058027
+	speed: 0.0095s/iter; left time: 193.0909s
+	iters: 700, epoch: 1 | loss: 0.3910160
+	speed: 0.0096s/iter; left time: 194.0856s
+	iters: 800, epoch: 1 | loss: 0.7482319
+	speed: 0.0096s/iter; left time: 193.7665s
+	iters: 900, epoch: 1 | loss: 0.2618953
+	speed: 0.0097s/iter; left time: 193.7588s
+	iters: 1000, epoch: 1 | loss: 0.4505308
+	speed: 0.0097s/iter; left time: 194.3917s
+Epoch: 1 cost time: 10.493724822998047
+Epoch: 1, Steps: 1048 | Train Loss: 0.5016459 Vali Loss: 0.2737134 Test Loss: 0.3930455
+Validation loss decreased (inf --> 0.273713).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.3143651
+	speed: 0.0464s/iter; left time: 918.8801s
+	iters: 200, epoch: 2 | loss: 0.3747793
+	speed: 0.0097s/iter; left time: 190.9868s
+	iters: 300, epoch: 2 | loss: 0.4556474
+	speed: 0.0097s/iter; left time: 190.5169s
+	iters: 400, epoch: 2 | loss: 0.3263993
+	speed: 0.0096s/iter; left time: 188.0645s
+	iters: 500, epoch: 2 | loss: 0.3577584
+	speed: 0.0097s/iter; left time: 188.7110s
+	iters: 600, epoch: 2 | loss: 0.4507349
+	speed: 0.0097s/iter; left time: 186.4315s
+	iters: 700, epoch: 2 | loss: 0.2968933
+	speed: 0.0096s/iter; left time: 184.1634s
+	iters: 800, epoch: 2 | loss: 0.7098505
+	speed: 0.0096s/iter; left time: 183.6871s
+	iters: 900, epoch: 2 | loss: 0.3197585
+	speed: 0.0100s/iter; left time: 189.9494s
+	iters: 1000, epoch: 2 | loss: 0.3105610
+	speed: 0.0099s/iter; left time: 186.3198s
+Epoch: 2 cost time: 10.182330131530762
+Epoch: 2, Steps: 1048 | Train Loss: 0.4162591 Vali Loss: 0.2723168 Test Loss: 0.3706844
+Validation loss decreased (0.273713 --> 0.272317).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4898618
+	speed: 0.0463s/iter; left time: 868.4552s
+	iters: 200, epoch: 3 | loss: 0.4330974
+	speed: 0.0096s/iter; left time: 178.9211s
+	iters: 300, epoch: 3 | loss: 0.3785843
+	speed: 0.0096s/iter; left time: 178.7086s
+	iters: 400, epoch: 3 | loss: 0.3010056
+	speed: 0.0097s/iter; left time: 178.3468s
+	iters: 500, epoch: 3 | loss: 0.3578785
+	speed: 0.0100s/iter; left time: 183.4335s
+	iters: 600, epoch: 3 | loss: 0.1981679
+	speed: 0.0099s/iter; left time: 180.0959s
+	iters: 700, epoch: 3 | loss: 0.4242818
+	speed: 0.0097s/iter; left time: 175.5596s
+	iters: 800, epoch: 3 | loss: 0.2453018
+	speed: 0.0099s/iter; left time: 179.3078s
+	iters: 900, epoch: 3 | loss: 0.2458098
+	speed: 0.0097s/iter; left time: 174.5895s
+	iters: 1000, epoch: 3 | loss: 0.2406235
+	speed: 0.0097s/iter; left time: 173.4288s
+Epoch: 3 cost time: 10.19811224937439
+Epoch: 3, Steps: 1048 | Train Loss: 0.3474533 Vali Loss: 0.2811686 Test Loss: 0.4183577
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3123676
+	speed: 0.0462s/iter; left time: 819.4072s
+	iters: 200, epoch: 4 | loss: 0.3072777
+	speed: 0.0098s/iter; left time: 171.8971s
+	iters: 300, epoch: 4 | loss: 0.3957446
+	speed: 0.0102s/iter; left time: 178.3137s
+	iters: 400, epoch: 4 | loss: 0.2897412
+	speed: 0.0097s/iter; left time: 169.4499s
+	iters: 500, epoch: 4 | loss: 0.2420442
+	speed: 0.0098s/iter; left time: 169.7149s
+	iters: 600, epoch: 4 | loss: 0.3162030
+	speed: 0.0111s/iter; left time: 191.2032s
+	iters: 700, epoch: 4 | loss: 0.2230558
+	speed: 0.0107s/iter; left time: 183.9588s
+	iters: 800, epoch: 4 | loss: 0.3814464
+	speed: 0.0118s/iter; left time: 200.7783s
+	iters: 900, epoch: 4 | loss: 0.2864847
+	speed: 0.0101s/iter; left time: 171.3012s
+	iters: 1000, epoch: 4 | loss: 0.2926113
+	speed: 0.0098s/iter; left time: 164.3856s
+Epoch: 4 cost time: 10.800976753234863
+Epoch: 4, Steps: 1048 | Train Loss: 0.3029709 Vali Loss: 0.2849234 Test Loss: 0.4155695
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.2952525
+	speed: 0.0465s/iter; left time: 775.6959s
+	iters: 200, epoch: 5 | loss: 0.3097184
+	speed: 0.0097s/iter; left time: 160.6494s
+	iters: 300, epoch: 5 | loss: 0.1563979
+	speed: 0.0098s/iter; left time: 161.3897s
+	iters: 400, epoch: 5 | loss: 0.2561654
+	speed: 0.0098s/iter; left time: 160.3734s
+	iters: 500, epoch: 5 | loss: 0.1536936
+	speed: 0.0099s/iter; left time: 161.0050s
+	iters: 600, epoch: 5 | loss: 0.3082329
+	speed: 0.0099s/iter; left time: 159.3548s
+	iters: 700, epoch: 5 | loss: 0.2547512
+	speed: 0.0097s/iter; left time: 156.4637s
+	iters: 800, epoch: 5 | loss: 0.2200522
+	speed: 0.0098s/iter; left time: 157.2764s
+	iters: 900, epoch: 5 | loss: 0.1547882
+	speed: 0.0098s/iter; left time: 155.2052s
+	iters: 1000, epoch: 5 | loss: 0.2714676
+	speed: 0.0099s/iter; left time: 155.5455s
+Epoch: 5 cost time: 10.382147789001465
+Epoch: 5, Steps: 1048 | Train Loss: 0.2631226 Vali Loss: 0.3117986 Test Loss: 0.4708478
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_ettm2_ettm2336720_fm_sl336_ll48_pl720_dm256_el2_imstar_spstocha_scdecomplinear_sd2023_h745dee9ca7<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 10801
+mse:0.37068441113148914, mae:0.390059097708734
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm2.csv --model_id ETTm2_96_720 --model SOFTS --data ETTm2 --features M --seq_len 96 --pred_len 720 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTm2_336_720 --seq_len 336 --label_len 48 --pred_len 720 --num_workers 0 --scheme_name decomp_linear_gated_k97 --decomposition_mode moving_avg --moving_avg 97 --trend_branch_mode linear --gate_mode vector --branch_fusion gated --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\focused_full_subset\metrics\decomp_linear_gated_k97_ettm2_sl336_h720_s2023.json" --collect_diagnostics
+

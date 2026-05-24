@@ -1,0 +1,44 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_336_720', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_linear_gated', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', moving_avg_kernels='25,49,97', trend_branch_mode='linear', branch_fusion='gated', forecast_fusion_mode='none', forecast_fusion_init=-2.0, collect_diagnostics=True, num_workers=0, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\focused_full_subset\\metrics\\decomp_linear_gated_etth1_sl336_h720_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth1336720_fm_sl336_ll48_pl720_dm256_el1_imstar_spstocha_scdecomplinear_sd2023_h36da82c4e3>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7585
+val 2161
+test 2161
+	iters: 100, epoch: 1 | loss: 0.5765200
+	speed: 0.0160s/iter; left time: 74.5604s
+	iters: 200, epoch: 1 | loss: 0.5543838
+	speed: 0.0064s/iter; left time: 29.0435s
+Epoch: 1 cost time: 1.8903703689575195
+Epoch: 1, Steps: 238 | Train Loss: 0.6034663 Vali Loss: 1.4602523 Test Loss: 0.5069255
+Validation loss decreased (inf --> 1.460252).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.5621923
+	speed: 0.0135s/iter; left time: 59.5264s
+	iters: 200, epoch: 2 | loss: 0.4756914
+	speed: 0.0065s/iter; left time: 28.0054s
+Epoch: 2 cost time: 1.5465302467346191
+Epoch: 2, Steps: 238 | Train Loss: 0.5301696 Vali Loss: 1.6264464 Test Loss: 0.5617649
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4670631
+	speed: 0.0132s/iter; left time: 55.3791s
+	iters: 200, epoch: 3 | loss: 0.4336998
+	speed: 0.0064s/iter; left time: 26.0589s
+Epoch: 3 cost time: 1.5330626964569092
+Epoch: 3, Steps: 238 | Train Loss: 0.4768709 Vali Loss: 1.7119883 Test Loss: 0.5472763
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4425245
+	speed: 0.0132s/iter; left time: 52.2038s
+	iters: 200, epoch: 4 | loss: 0.4306156
+	speed: 0.0063s/iter; left time: 24.3784s
+Epoch: 4 cost time: 1.516897439956665
+Epoch: 4, Steps: 238 | Train Loss: 0.4452981 Vali Loss: 1.8690217 Test Loss: 0.5234976
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth1336720_fm_sl336_ll48_pl720_dm256_el1_imstar_spstocha_scdecomplinear_sd2023_h36da82c4e3<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.5069255148961774, mae:0.5020142765521782
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_720 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 720 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh1_336_720 --seq_len 336 --label_len 48 --pred_len 720 --num_workers 0 --scheme_name decomp_linear_gated --decomposition_mode moving_avg --trend_branch_mode linear --gate_mode vector --branch_fusion gated --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\focused_full_subset\metrics\decomp_linear_gated_etth1_sl336_h720_s2023.json" --collect_diagnostics
+

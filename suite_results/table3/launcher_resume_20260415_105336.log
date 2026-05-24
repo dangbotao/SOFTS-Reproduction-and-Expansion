@@ -1,0 +1,55 @@
+[skip] etth2_h96_ci -> existing success metrics
+[skip] etth2_h96_mean -> existing success metrics
+[skip] etth2_h96_max -> existing success metrics
+[skip] etth2_h96_weighted -> existing success metrics
+[skip] etth2_h96_stochastic -> existing success metrics
+[skip] etth2_h192_ci -> existing success metrics
+[skip] etth2_h192_mean -> existing success metrics
+[skip] etth2_h192_max -> existing success metrics
+[skip] etth2_h192_weighted -> existing success metrics
+[skip] etth2_h192_stochastic -> existing success metrics
+[skip] etth2_h336_ci -> existing success metrics
+[skip] etth2_h336_mean -> existing success metrics
+[skip] etth2_h336_max -> existing success metrics
+[skip] etth2_h336_weighted -> existing success metrics
+[skip] etth2_h336_stochastic -> existing success metrics
+[skip] etth2_h720_ci -> existing success metrics
+[skip] etth2_h720_mean -> existing success metrics
+[skip] etth2_h720_max -> existing success metrics
+[skip] etth2_h720_weighted -> existing success metrics
+[skip] etth2_h720_stochastic -> existing success metrics
+[skip] ecl_h96_ci -> existing success metrics
+[skip] ecl_h96_mean -> existing success metrics
+[skip] ecl_h96_max -> existing success metrics
+[skip] ecl_h96_weighted -> existing success metrics
+[skip] ecl_h96_stochastic -> existing success metrics
+[skip] ecl_h192_ci -> existing success metrics
+[skip] ecl_h192_mean -> existing success metrics
+[skip] ecl_h192_max -> existing success metrics
+[skip] ecl_h192_weighted -> existing success metrics
+[skip] ecl_h192_stochastic -> existing success metrics
+[skip] ecl_h336_ci -> existing success metrics
+[skip] ecl_h336_mean -> existing success metrics
+[skip] ecl_h336_max -> existing success metrics
+[skip] ecl_h336_weighted -> existing success metrics
+[skip] ecl_h336_stochastic -> existing success metrics
+[skip] ecl_h720_ci -> existing success metrics
+[skip] ecl_h720_mean -> existing success metrics
+[skip] ecl_h720_max -> existing success metrics
+[skip] ecl_h720_weighted -> existing success metrics
+[skip] ecl_h720_stochastic -> existing success metrics
+[skip] traffic_h96_ci -> existing success metrics
+[skip] traffic_h96_mean -> existing success metrics
+[skip] traffic_h96_max -> existing success metrics
+[done] traffic_h96_weighted (2650.8s)
+[done] traffic_h96_stochastic (2593.2s)
+[done] traffic_h192_ci (2166.6s)
+[done] traffic_h192_mean (2607.3s)
+[done] traffic_h192_max (2585.5s)
+[done] traffic_h192_weighted (2641.3s)
+[done] traffic_h192_stochastic (2595.1s)
+[done] traffic_h336_ci (2327.8s)
+[done] traffic_h336_mean (2716.0s)
+[done] traffic_h336_max (2728.7s)
+[done] traffic_h336_weighted (4129.8s)
+[done] traffic_h336_stochastic (4308.2s)

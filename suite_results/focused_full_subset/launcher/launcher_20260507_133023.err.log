@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\tools\run_ett_stage2.py", line 807, in <module>
+    raise SystemExit(main())
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\tools\run_ett_stage2.py", line 798, in main
+    run_speed_benchmark(output_root)
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\tools\run_ett_stage2.py", line 722, in run_speed_benchmark
+    batch = prepare_benchmark_batch(args)
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\tools\run_ett_stage2.py", line 678, in prepare_benchmark_batch
+    data_set, data_loader = data_provider(args, 'train')
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\data_provider\data_factory.py", line 38, in data_provider
+    data_set = Data(
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\data_provider\data_loader.py", line 42, in __init__
+    self.__read_data__()
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\data_provider\data_loader.py", line 46, in __read_data__
+    df_raw = pd.read_csv(os.path.join(self.root_path,
+  File "D:\deep learning\envs\5020\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "D:\deep learning\envs\5020\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "D:\deep learning\envs\5020\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "D:\deep learning\envs\5020\lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+  File "D:\deep learning\envs\5020\lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: './dataset/ETT-small/ETTh1.csv'

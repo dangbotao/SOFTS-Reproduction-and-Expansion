@@ -1,0 +1,44 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_336_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', branch_fusion='sum', collect_diagnostics=False, num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage2\\metrics\\original_etth1_sl336_h336_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth1336336_fm_sl336_ll48_pl336_dm256_el1_imstar_spstocha_sd2023_h16c1401334>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7969
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.5325634
+	speed: 0.0838s/iter; left time: 410.8941s
+	iters: 200, epoch: 1 | loss: 0.4543706
+	speed: 0.0051s/iter; left time: 24.6597s
+Epoch: 1 cost time: 9.01983642578125
+Epoch: 1, Steps: 250 | Train Loss: 0.4934140 Vali Loss: 1.1896852 Test Loss: 0.4674126
+Validation loss decreased (inf --> 1.189685).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.4019021
+	speed: 0.2352s/iter; left time: 1093.8810s
+	iters: 200, epoch: 2 | loss: 0.4888786
+	speed: 0.0051s/iter; left time: 23.1369s
+Epoch: 2 cost time: 8.673909902572632
+Epoch: 2, Steps: 250 | Train Loss: 0.4396467 Vali Loss: 1.2041340 Test Loss: 0.4843993
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4339285
+	speed: 0.2319s/iter; left time: 1020.5711s
+	iters: 200, epoch: 3 | loss: 0.3895360
+	speed: 0.0050s/iter; left time: 21.6123s
+Epoch: 3 cost time: 8.59422492980957
+Epoch: 3, Steps: 250 | Train Loss: 0.3992219 Vali Loss: 1.2487420 Test Loss: 0.5357071
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3699953
+	speed: 0.2408s/iter; left time: 999.7026s
+	iters: 200, epoch: 4 | loss: 0.4254422
+	speed: 0.0050s/iter; left time: 20.3148s
+Epoch: 4 cost time: 8.57614517211914
+Epoch: 4, Steps: 250 | Train Loss: 0.3622572 Vali Loss: 1.2353558 Test Loss: 0.6030958
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth1336336_fm_sl336_ll48_pl336_dm256_el1_imstar_spstocha_sd2023_h16c1401334<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.46741260709369115, mae:0.46391271575260723
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh1_336_336 --seq_len 336 --label_len 48 --pred_len 336 --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage2\metrics\original_etth1_sl336_h336_s2023.json"
+

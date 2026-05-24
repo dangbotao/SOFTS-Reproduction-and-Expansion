@@ -1,0 +1,5 @@
+scheme_key,scheme_label,completed_tasks,expected_tasks,avg_mse,avg_mae,avg_rel_mse_improvement,avg_rel_mae_improvement,win_rate,seed_std,accepted,short
+decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,24,24,0.43125945281734146,0.44120126213744204,0.026520101125780737,0.019625685085780508,0.5416666666666666,0.01261452162632101,False,Linear gated
+decomp_linear_gated_k97,Decomp Linear Gated k97,24,24,0.4307192828479761,0.44117377913409955,0.02586253861792455,0.01875690335449443,0.6666666666666666,0.01931761146637587,True,Linear gated k97
+original,Original SOFTS,24,24,0.4426975012154356,0.4498636664999529,0.0,0.0,0.0,0.0,False,Original
+decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,24,24,0.4527934376194193,0.45350515583909845,-0.020656922177988292,-0.007072934252060108,0.5416666666666666,0.00962975548165531,False,Residual linear gated

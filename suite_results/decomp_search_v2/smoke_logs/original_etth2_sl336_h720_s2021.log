@@ -1,0 +1,20 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_336_720', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', trend_branch_mode='star', branch_fusion='sum', collect_diagnostics=False, num_workers=0, itr=1, train_epochs=1, batch_size=32, patience=1, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=False, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\decomp_search_v2\\smoke_metrics\\original_etth2_sl336_h720_s2021.json')
+Use CPU
+>>>>>>>start training : long_softs_etth2_etth2336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_sd2021_h528f58dfdd>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7585
+val 2161
+test 2161
+	iters: 100, epoch: 1 | loss: 0.8348585
+	speed: 0.0131s/iter; left time: 1.8272s
+	iters: 200, epoch: 1 | loss: 0.7321511
+	speed: 0.0071s/iter; left time: 0.2779s
+Epoch: 1 cost time: 1.7167232036590576
+Epoch: 1, Steps: 238 | Train Loss: 0.8248255 Vali Loss: 0.6075375 Test Loss: 0.4201352
+Validation loss decreased (inf --> 0.607538).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_softs_etth2_etth2336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_sd2021_h528f58dfdd<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.4201351654634383, mae:0.4485794941565881
+D:\anaconda3\python.exe -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_720 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 720 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh2_336_720 --seq_len 336 --label_len 48 --pred_len 720 --train_epochs 1 --patience 1 --num_workers 0 --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\decomp_search_v2\smoke_metrics\original_etth2_sl336_h720_s2021.json"
+

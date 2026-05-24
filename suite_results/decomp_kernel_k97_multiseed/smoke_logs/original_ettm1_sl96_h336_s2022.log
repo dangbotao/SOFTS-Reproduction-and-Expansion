@@ -1,0 +1,58 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm1_96_336', model='SOFTS', data='ETTm1', root_path='./dataset/ETT-small/', data_path='ETTm1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', trend_branch_mode='star', branch_fusion='sum', collect_diagnostics=False, num_workers=0, itr=1, train_epochs=1, batch_size=16, patience=1, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=False, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\decomp_kernel_k97_multiseed\\smoke_metrics\\original_ettm1_sl96_h336_s2022.json')
+Use CPU
+>>>>>>>start training : long_softs_ettm1_ettm196336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_sd2022_hb73236ba1d>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 34129
+val 11185
+test 11185
+	iters: 100, epoch: 1 | loss: 0.5617422
+	speed: 0.0110s/iter; left time: 22.3564s
+	iters: 200, epoch: 1 | loss: 0.5069825
+	speed: 0.0047s/iter; left time: 9.1632s
+	iters: 300, epoch: 1 | loss: 0.3818836
+	speed: 0.0047s/iter; left time: 8.5389s
+	iters: 400, epoch: 1 | loss: 0.3235189
+	speed: 0.0049s/iter; left time: 8.4977s
+	iters: 500, epoch: 1 | loss: 0.5522405
+	speed: 0.0046s/iter; left time: 7.5347s
+	iters: 600, epoch: 1 | loss: 0.3759341
+	speed: 0.0048s/iter; left time: 7.3130s
+	iters: 700, epoch: 1 | loss: 0.3718387
+	speed: 0.0046s/iter; left time: 6.6557s
+	iters: 800, epoch: 1 | loss: 0.3286223
+	speed: 0.0046s/iter; left time: 6.1278s
+	iters: 900, epoch: 1 | loss: 0.3274685
+	speed: 0.0047s/iter; left time: 5.8609s
+	iters: 1000, epoch: 1 | loss: 0.3973054
+	speed: 0.0048s/iter; left time: 5.4126s
+	iters: 1100, epoch: 1 | loss: 0.4060346
+	speed: 0.0048s/iter; left time: 4.9340s
+	iters: 1200, epoch: 1 | loss: 0.3913682
+	speed: 0.0047s/iter; left time: 4.3994s
+	iters: 1300, epoch: 1 | loss: 0.5836273
+	speed: 0.0048s/iter; left time: 3.9693s
+	iters: 1400, epoch: 1 | loss: 0.3765582
+	speed: 0.0047s/iter; left time: 3.4776s
+	iters: 1500, epoch: 1 | loss: 0.4125379
+	speed: 0.0046s/iter; left time: 2.9362s
+	iters: 1600, epoch: 1 | loss: 0.5221061
+	speed: 0.0047s/iter; left time: 2.5058s
+	iters: 1700, epoch: 1 | loss: 0.2959571
+	speed: 0.0048s/iter; left time: 2.0773s
+	iters: 1800, epoch: 1 | loss: 0.3335420
+	speed: 0.0047s/iter; left time: 1.5706s
+	iters: 1900, epoch: 1 | loss: 0.2986393
+	speed: 0.0047s/iter; left time: 1.1127s
+	iters: 2000, epoch: 1 | loss: 0.4077615
+	speed: 0.0047s/iter; left time: 0.6406s
+	iters: 2100, epoch: 1 | loss: 0.4690409
+	speed: 0.0047s/iter; left time: 0.1662s
+Epoch: 1 cost time: 10.08795714378357
+Epoch: 1, Steps: 2134 | Train Loss: 0.4010616 Vali Loss: 0.6665140 Test Loss: 0.4033730
+Validation loss decreased (inf --> 0.666514).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_softs_ettm1_ettm196336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_sd2022_hb73236ba1d<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11185
+mse:0.4033729515173737, mae:0.40930084375382325
+D:\anaconda3\python.exe -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --task_name long_term_forecast --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm1.csv --model_id ETTm1_96_336 --model SOFTS --data ETTm1 --features M --seq_len 96 --pred_len 336 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --batch_size 16 --learning_rate 0.0003 --train_epochs 50 --lradj cosine --des Exp --itr 1 --model_id ETTm1_96_336 --seq_len 96 --label_len 48 --pred_len 336 --train_epochs 1 --patience 1 --num_workers 0 --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\decomp_kernel_k97_multiseed\smoke_metrics\original_ettm1_sl96_h336_s2022.json"
+

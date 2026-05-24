@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_96_96', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='hierarchical_star', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=4, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\hierarchical_star_etth2_h96_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth2_etth29696_fm_sl96_ll48_pl96_dm128_el2_imstar_spstocha_schierarchical_sd2022_hb287de717f>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8449
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.4411691
+	speed: 0.0867s/iter; left time: 450.8051s
+	iters: 200, epoch: 1 | loss: 0.2988815
+	speed: 0.0120s/iter; left time: 61.4580s
+Epoch: 1 cost time: 10.592861413955688
+Epoch: 1, Steps: 265 | Train Loss: 0.4436630 Vali Loss: 0.2221434 Test Loss: 0.3049825
+Validation loss decreased (inf --> 0.222143).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.2936252
+	speed: 0.2389s/iter; left time: 1179.2336s
+	iters: 200, epoch: 2 | loss: 0.5025545
+	speed: 0.0122s/iter; left time: 58.8555s
+Epoch: 2 cost time: 10.232884883880615
+Epoch: 2, Steps: 265 | Train Loss: 0.3703797 Vali Loss: 0.2205843 Test Loss: 0.3146726
+Validation loss decreased (0.222143 --> 0.220584).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.3643245
+	speed: 0.2392s/iter; left time: 1117.2470s
+	iters: 200, epoch: 3 | loss: 0.4711278
+	speed: 0.0121s/iter; left time: 55.3391s
+Epoch: 3 cost time: 10.225937843322754
+Epoch: 3, Steps: 265 | Train Loss: 0.3393606 Vali Loss: 0.2248515 Test Loss: 0.3245989
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4003107
+	speed: 0.2409s/iter; left time: 1061.2030s
+	iters: 200, epoch: 4 | loss: 0.3232444
+	speed: 0.0123s/iter; left time: 52.8639s
+Epoch: 4 cost time: 10.340128421783447
+Epoch: 4, Steps: 265 | Train Loss: 0.3203423 Vali Loss: 0.2263074 Test Loss: 0.3282085
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.2371476
+	speed: 0.2389s/iter; left time: 989.1647s
+	iters: 200, epoch: 5 | loss: 0.3000930
+	speed: 0.0120s/iter; left time: 48.6220s
+Epoch: 5 cost time: 10.247739791870117
+Epoch: 5, Steps: 265 | Train Loss: 0.3052904 Vali Loss: 0.2377799 Test Loss: 0.3384187
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth2_etth29696_fm_sl96_ll48_pl96_dm128_el2_imstar_spstocha_schierarchical_sd2022_hb287de717f<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.3146725577287229, mae:0.3572007429824483
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_96 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 96 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name hierarchical_star --hierarchical_groups 4 --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\hierarchical_star_etth2_h96_s2022.json"
+

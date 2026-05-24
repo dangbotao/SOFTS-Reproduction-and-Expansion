@@ -1,0 +1,20 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_96_336', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_linear_gated', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', trend_branch_mode='linear', branch_fusion='gated', collect_diagnostics=True, num_workers=0, itr=1, train_epochs=1, batch_size=32, patience=1, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=False, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\decomp_search_v2_multiseed\\smoke_metrics\\decomp_linear_gated_etth2_sl96_h336_s2022.json')
+Use CPU
+>>>>>>>start training : long_softs_etth2_etth296336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scdecomplinear_sd2022_h7b0c21a44a>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.6103867
+	speed: 0.0166s/iter; left time: 2.6164s
+	iters: 200, epoch: 1 | loss: 0.5379231
+	speed: 0.0106s/iter; left time: 0.6136s
+Epoch: 1 cost time: 2.6896748542785645
+Epoch: 1, Steps: 257 | Train Loss: 0.6838608 Vali Loss: 0.3702620 Test Loss: 0.4268268
+Validation loss decreased (inf --> 0.370262).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_softs_etth2_etth296336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scdecomplinear_sd2022_h7b0c21a44a<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.4268267834818902, mae:0.43589180583803966
+D:\anaconda3\python.exe -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_336 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 336 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh2_96_336 --seq_len 96 --label_len 48 --pred_len 336 --train_epochs 1 --patience 1 --num_workers 0 --scheme_name decomp_linear_gated --decomposition_mode moving_avg --trend_branch_mode linear --gate_mode vector --branch_fusion gated --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\decomp_search_v2_multiseed\smoke_metrics\decomp_linear_gated_etth2_sl96_h336_s2022.json" --collect_diagnostics
+

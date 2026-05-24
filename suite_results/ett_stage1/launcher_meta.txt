@@ -1,0 +1,7 @@
+﻿started_at=2026-04-17T09:30:03.7872761+08:00
+pid=45248
+cwd=D:\deep learning\project\Time-Series-Library-main
+python=D:\deep learning\envs\5020\python.exe
+args=-u .\SOFTS-main\tools\run_ett_stage1.py --resume
+stdout=D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\launcher_resume_20260417_093003.log
+stderr=D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\launcher_resume_20260417_093003.err.log

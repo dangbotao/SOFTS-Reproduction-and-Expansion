@@ -1,0 +1,98 @@
+[skip] etth2_h96_ci -> existing success metrics
+[skip] etth2_h96_mean -> existing success metrics
+[skip] etth2_h96_max -> existing success metrics
+[skip] etth2_h96_weighted -> existing success metrics
+[skip] etth2_h96_stochastic -> existing success metrics
+[skip] etth2_h192_ci -> existing success metrics
+[skip] etth2_h192_mean -> existing success metrics
+[skip] etth2_h192_max -> existing success metrics
+[skip] etth2_h192_weighted -> existing success metrics
+[skip] etth2_h192_stochastic -> existing success metrics
+[skip] etth2_h336_ci -> existing success metrics
+[skip] etth2_h336_mean -> existing success metrics
+[skip] etth2_h336_max -> existing success metrics
+[skip] etth2_h336_weighted -> existing success metrics
+[skip] etth2_h336_stochastic -> existing success metrics
+[skip] etth2_h720_ci -> existing success metrics
+[skip] etth2_h720_mean -> existing success metrics
+[skip] etth2_h720_max -> existing success metrics
+[skip] etth2_h720_weighted -> existing success metrics
+[skip] etth2_h720_stochastic -> existing success metrics
+[skip] ecl_h96_ci -> existing success metrics
+[skip] ecl_h96_mean -> existing success metrics
+[skip] ecl_h96_max -> existing success metrics
+[skip] ecl_h96_weighted -> existing success metrics
+[skip] ecl_h96_stochastic -> existing success metrics
+[skip] ecl_h192_ci -> existing success metrics
+[skip] ecl_h192_mean -> existing success metrics
+[skip] ecl_h192_max -> existing success metrics
+[skip] ecl_h192_weighted -> existing success metrics
+[skip] ecl_h192_stochastic -> existing success metrics
+[skip] ecl_h336_ci -> existing success metrics
+[skip] ecl_h336_mean -> existing success metrics
+[skip] ecl_h336_max -> existing success metrics
+[skip] ecl_h336_weighted -> existing success metrics
+[skip] ecl_h336_stochastic -> existing success metrics
+[skip] ecl_h720_ci -> existing success metrics
+[skip] ecl_h720_mean -> existing success metrics
+[skip] ecl_h720_max -> existing success metrics
+[skip] ecl_h720_weighted -> existing success metrics
+[skip] ecl_h720_stochastic -> existing success metrics
+[skip] traffic_h96_ci -> existing success metrics
+[skip] traffic_h96_mean -> existing success metrics
+[skip] traffic_h96_max -> existing success metrics
+[skip] traffic_h96_weighted -> existing success metrics
+[skip] traffic_h96_stochastic -> existing success metrics
+[skip] traffic_h192_ci -> existing success metrics
+[skip] traffic_h192_mean -> existing success metrics
+[skip] traffic_h192_max -> existing success metrics
+[skip] traffic_h192_weighted -> existing success metrics
+[skip] traffic_h192_stochastic -> existing success metrics
+[skip] traffic_h336_ci -> existing success metrics
+[skip] traffic_h336_mean -> existing success metrics
+[skip] traffic_h336_max -> existing success metrics
+[skip] traffic_h336_weighted -> existing success metrics
+[skip] traffic_h336_stochastic -> existing success metrics
+[done] traffic_h720_ci (3055.1s)
+[done] traffic_h720_mean (3381.8s)
+[done] traffic_h720_max (3262.9s)
+[done] traffic_h720_weighted (3301.1s)
+[done] traffic_h720_stochastic (3298.6s)
+[done] weather_h96_ci (341.2s)
+[done] weather_h96_mean (412.8s)
+[done] weather_h96_max (413.1s)
+[done] weather_h96_weighted (421.3s)
+[done] weather_h96_stochastic (437.7s)
+[done] weather_h192_ci (354.6s)
+[done] weather_h192_mean (420.3s)
+[done] weather_h192_max (429.1s)
+[done] weather_h192_weighted (434.4s)
+[done] weather_h192_stochastic (445.0s)
+[done] weather_h336_ci (357.3s)
+[done] weather_h336_mean (427.1s)
+[done] weather_h336_max (434.1s)
+[done] weather_h336_weighted (438.9s)
+[done] weather_h336_stochastic (445.5s)
+[done] weather_h720_ci (351.9s)
+[done] weather_h720_mean (430.7s)
+[done] weather_h720_max (420.7s)
+[done] weather_h720_weighted (423.9s)
+[done] weather_h720_stochastic (440.3s)
+[done] solar_h96_ci (322.1s)
+[done] solar_h96_mean (348.5s)
+[done] solar_h96_max (349.6s)
+[done] solar_h96_weighted (353.1s)
+[done] solar_h96_stochastic (356.1s)
+[done] solar_h192_ci (338.6s)
+[done] solar_h192_mean (366.1s)
+[done] solar_h192_max (367.5s)
+[done] solar_h192_weighted (372.2s)
+[done] solar_h192_stochastic (371.9s)
+[done] solar_h336_ci (366.2s)
+[done] solar_h336_mean (394.8s)
+[done] solar_h336_max (390.2s)
+[done] solar_h336_weighted (394.3s)
+[done] solar_h336_stochastic (393.7s)
+[done] solar_h720_ci (442.8s)
+[done] solar_h720_mean (461.5s)
+[done] solar_h720_max (463.0s)

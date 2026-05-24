@@ -1,0 +1,68 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='gated_star', embedding_mode='single', patch_sizes='', gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\gated_star_etth1_h336_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scgatedstar_sd2023_ha040adc23d>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.6079753
+	speed: 0.0879s/iter; left time: 443.2504s
+	iters: 200, epoch: 1 | loss: 0.5396275
+	speed: 0.0059s/iter; left time: 29.2104s
+Epoch: 1 cost time: 9.632776260375977
+Epoch: 1, Steps: 257 | Train Loss: 0.5106712 Vali Loss: 1.2887645 Test Loss: 0.4888148
+Validation loss decreased (inf --> 1.288764).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.4361370
+	speed: 0.2480s/iter; left time: 1186.1988s
+	iters: 200, epoch: 2 | loss: 0.5149555
+	speed: 0.0055s/iter; left time: 25.9522s
+Epoch: 2 cost time: 9.271227836608887
+Epoch: 2, Steps: 257 | Train Loss: 0.4727571 Vali Loss: 1.2943845 Test Loss: 0.4837276
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4914332
+	speed: 0.2460s/iter; left time: 1113.5907s
+	iters: 200, epoch: 3 | loss: 0.4507472
+	speed: 0.0059s/iter; left time: 25.9328s
+Epoch: 3 cost time: 9.262991428375244
+Epoch: 3, Steps: 257 | Train Loss: 0.4573896 Vali Loss: 1.2992081 Test Loss: 0.4773778
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4501207
+	speed: 0.2442s/iter; left time: 1042.7769s
+	iters: 200, epoch: 4 | loss: 0.4496743
+	speed: 0.0059s/iter; left time: 24.5088s
+Epoch: 4 cost time: 9.311944484710693
+Epoch: 4, Steps: 257 | Train Loss: 0.4462425 Vali Loss: 1.2845752 Test Loss: 0.4812193
+Validation loss decreased (1.288764 --> 1.284575).  Saving model ...
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.4784108
+	speed: 0.2444s/iter; left time: 980.8219s
+	iters: 200, epoch: 5 | loss: 0.4126685
+	speed: 0.0056s/iter; left time: 21.8415s
+Epoch: 5 cost time: 9.227589130401611
+Epoch: 5, Steps: 257 | Train Loss: 0.4345175 Vali Loss: 1.2860630 Test Loss: 0.4785863
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00025606601717798207
+	iters: 100, epoch: 6 | loss: 0.4039667
+	speed: 0.2434s/iter; left time: 914.2175s
+	iters: 200, epoch: 6 | loss: 0.4322293
+	speed: 0.0059s/iter; left time: 21.6286s
+Epoch: 6 cost time: 9.146525144577026
+Epoch: 6, Steps: 257 | Train Loss: 0.4246211 Vali Loss: 1.2912391 Test Loss: 0.4803500
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00023816778784387094
+	iters: 100, epoch: 7 | loss: 0.4337277
+	speed: 0.2433s/iter; left time: 851.4643s
+	iters: 200, epoch: 7 | loss: 0.4047690
+	speed: 0.0056s/iter; left time: 19.1652s
+Epoch: 7 cost time: 9.204616069793701
+Epoch: 7, Steps: 257 | Train Loss: 0.4128348 Vali Loss: 1.3055738 Test Loss: 0.4829395
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scgatedstar_sd2023_ha040adc23d<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.4812193343587849, mae:0.46093466415386536
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name gated_star --gate_mode vector --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\gated_star_etth1_h336_s2023.json"
+

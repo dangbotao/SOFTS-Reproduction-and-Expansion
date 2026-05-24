@@ -1,0 +1,13 @@
+scheme_key,scheme_label,dataset,avg_rel_mse,wins,tasks,avg_delta_mse,short
+decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,ETTh1,-0.04357518890941242,0,6,-0.021163347063288113,Linear gated
+decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,ETTh2,0.11580170533306827,6,6,0.05072291467304892,Linear gated
+decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,ETTm1,0.023249786285150748,3,6,0.0117740885898978,Linear gated
+decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,ETTm2,0.010604101794316348,4,6,0.0044185373927179495,Linear gated
+decomp_linear_gated_k97,Decomp Linear Gated k97,ETTh1,-0.0012092800646306,2,6,-0.0005142751086480664,Linear gated k97
+decomp_linear_gated_k97,Decomp Linear Gated k97,ETTh2,0.08425569040066816,6,6,0.036714914573042434,Linear gated k97
+decomp_linear_gated_k97,Decomp Linear Gated k97,ETTm1,0.0407230357553777,5,6,0.0194296589820167,Linear gated k97
+decomp_linear_gated_k97,Decomp Linear Gated k97,ETTm2,-0.020319291619717118,3,6,-0.007717424976572966,Linear gated k97
+decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,ETTh1,-0.09185100264894898,0,6,-0.04462351567598467,Residual linear gated
+decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,ETTh2,0.03245129268183533,6,6,0.014263713564858718,Residual linear gated
+decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,ETTm1,-0.02498051648452547,2,6,-0.010843082522513035,Residual linear gated
+decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,ETTm2,0.0017525377396859002,5,6,0.0008191390177042499,Residual linear gated

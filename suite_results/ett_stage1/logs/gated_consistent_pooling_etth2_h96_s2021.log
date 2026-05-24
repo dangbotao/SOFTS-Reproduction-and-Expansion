@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_96_96', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='expectation', scheme_name='gated_consistent_pooling', embedding_mode='single', patch_sizes='', gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\gated_consistent_pooling_etth2_h96_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth2_etth29696_fm_sl96_ll48_pl96_dm128_el2_imstar_spexpect_scgatedconsist_sd2021_h15b59abb94>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8449
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.2924951
+	speed: 0.0884s/iter; left time: 459.5358s
+	iters: 200, epoch: 1 | loss: 0.7227122
+	speed: 0.0067s/iter; left time: 34.3435s
+Epoch: 1 cost time: 9.7198007106781
+Epoch: 1, Steps: 265 | Train Loss: 0.4389233 Vali Loss: 0.2226131 Test Loss: 0.2991628
+Validation loss decreased (inf --> 0.222613).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.3870505
+	speed: 0.2464s/iter; left time: 1216.2208s
+	iters: 200, epoch: 2 | loss: 0.4099883
+	speed: 0.0068s/iter; left time: 32.8199s
+Epoch: 2 cost time: 9.500306129455566
+Epoch: 2, Steps: 265 | Train Loss: 0.3852931 Vali Loss: 0.2222921 Test Loss: 0.2995308
+Validation loss decreased (0.222613 --> 0.222292).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.1742465
+	speed: 0.2462s/iter; left time: 1150.1765s
+	iters: 200, epoch: 3 | loss: 0.3445782
+	speed: 0.0068s/iter; left time: 31.2120s
+Epoch: 3 cost time: 9.515222549438477
+Epoch: 3, Steps: 265 | Train Loss: 0.3430898 Vali Loss: 0.2303616 Test Loss: 0.3274377
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3364622
+	speed: 0.2446s/iter; left time: 1077.9060s
+	iters: 200, epoch: 4 | loss: 0.5212308
+	speed: 0.0063s/iter; left time: 26.9960s
+Epoch: 4 cost time: 9.422536611557007
+Epoch: 4, Steps: 265 | Train Loss: 0.3135052 Vali Loss: 0.2363066 Test Loss: 0.3410233
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.2405482
+	speed: 0.2481s/iter; left time: 1027.5023s
+	iters: 200, epoch: 5 | loss: 0.2825491
+	speed: 0.0064s/iter; left time: 26.0075s
+Epoch: 5 cost time: 9.597287893295288
+Epoch: 5, Steps: 265 | Train Loss: 0.2940409 Vali Loss: 0.2474086 Test Loss: 0.3442175
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth2_etth29696_fm_sl96_ll48_pl96_dm128_el2_imstar_spexpect_scgatedconsist_sd2021_h15b59abb94<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.29953075285392344, mae:0.3463723982739491
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_96 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 96 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name gated_consistent_pooling --gate_mode vector --star_pooling expectation --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\gated_consistent_pooling_etth2_h96_s2021.json"
+

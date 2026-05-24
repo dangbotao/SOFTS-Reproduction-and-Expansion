@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\original_etth1_h336_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_sd2023_hbd9ca4ddf7>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.4875979
+	speed: 0.1527s/iter; left time: 769.8414s
+	iters: 200, epoch: 1 | loss: 0.5299478
+	speed: 0.0095s/iter; left time: 46.7404s
+Epoch: 1 cost time: 16.10516929626465
+Epoch: 1, Steps: 257 | Train Loss: 0.5098099 Vali Loss: 1.2944985 Test Loss: 0.4964848
+Validation loss decreased (inf --> 1.294498).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.4091324
+	speed: 0.4187s/iter; left time: 2002.8630s
+	iters: 200, epoch: 2 | loss: 0.5393730
+	speed: 0.0093s/iter; left time: 43.5728s
+Epoch: 2 cost time: 15.651652336120605
+Epoch: 2, Steps: 257 | Train Loss: 0.4753004 Vali Loss: 1.2939490 Test Loss: 0.4907480
+Validation loss decreased (1.294498 --> 1.293949).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4301364
+	speed: 0.4218s/iter; left time: 1909.6374s
+	iters: 200, epoch: 3 | loss: 0.4619392
+	speed: 0.0093s/iter; left time: 41.0562s
+Epoch: 3 cost time: 16.1064555644989
+Epoch: 3, Steps: 257 | Train Loss: 0.4612793 Vali Loss: 1.3036046 Test Loss: 0.4962291
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4371552
+	speed: 0.4211s/iter; left time: 1797.8845s
+	iters: 200, epoch: 4 | loss: 0.3930420
+	speed: 0.0092s/iter; left time: 38.3154s
+Epoch: 4 cost time: 15.578540086746216
+Epoch: 4, Steps: 257 | Train Loss: 0.4514688 Vali Loss: 1.2987085 Test Loss: 0.5182174
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.4440488
+	speed: 0.4194s/iter; left time: 1682.9426s
+	iters: 200, epoch: 5 | loss: 0.4189212
+	speed: 0.0097s/iter; left time: 37.7907s
+Epoch: 5 cost time: 15.820804119110107
+Epoch: 5, Steps: 257 | Train Loss: 0.4413396 Vali Loss: 1.3018936 Test Loss: 0.4843344
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_sd2023_hbd9ca4ddf7<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.49074798255631874, mae:0.4641327643909717
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\original_etth1_h336_s2023.json"
+

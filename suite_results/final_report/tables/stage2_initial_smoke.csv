@@ -1,0 +1,7 @@
+scheme_key,scheme_label,completed_tasks,expected_tasks,avg_mse,avg_mae,avg_rel_mse_improvement,avg_rel_mae_improvement,win_rate,seed_std,accepted,short
+decomp_gated,Decomposition + Gated-STAR,4,4,0.4151719835464532,0.42727014676799474,0.0066194485003266985,0.004838227103700481,0.5,0.0,False,Decomp + Gated
+original,Original SOFTS,4,4,0.4178545332872128,0.42943385046770655,0.0,0.0,0.0,0.0,False,Original
+decomposition,Decomposition-SOFTS,4,4,0.4192931144858558,0.42990675042047954,-0.003448955297338846,-0.0011035700825054384,0.25,0.0,False,Decomposition
+gated_star,Gated-STAR,4,4,0.420264232658575,0.4308575492923798,-0.005770190459743044,-0.0033132111234216487,0.25,0.0,False,Gated-STAR
+decomp_frequency,Decomposition + Frequency-aware Inverted Embedding,4,4,0.42720160063101875,0.43468381974270764,-0.022098990149684528,-0.01231323582794814,0.0,0.0,False,Decomp + Frequency
+light_temporal,Light Temporal Encoder + STAR,4,4,0.42883370296880113,0.4387904199235118,-0.02592236191896832,-0.02149499263160282,0.0,0.0,False,Light temporal

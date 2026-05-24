@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='gated_star', embedding_mode='single', patch_sizes='', gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\gated_star_etth1_h336_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scgatedstar_sd2021_h661da02882>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.5372411
+	speed: 0.0880s/iter; left time: 443.6074s
+	iters: 200, epoch: 1 | loss: 0.5289989
+	speed: 0.0057s/iter; left time: 28.2945s
+Epoch: 1 cost time: 9.544546604156494
+Epoch: 1, Steps: 257 | Train Loss: 0.5110196 Vali Loss: 1.2958254 Test Loss: 0.4874570
+Validation loss decreased (inf --> 1.295825).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.5007803
+	speed: 0.2447s/iter; left time: 1170.7164s
+	iters: 200, epoch: 2 | loss: 0.4655208
+	speed: 0.0057s/iter; left time: 26.5851s
+Epoch: 2 cost time: 9.353901624679565
+Epoch: 2, Steps: 257 | Train Loss: 0.4731328 Vali Loss: 1.2890515 Test Loss: 0.4912896
+Validation loss decreased (1.295825 --> 1.289052).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.5069634
+	speed: 0.2518s/iter; left time: 1139.8414s
+	iters: 200, epoch: 3 | loss: 0.4742425
+	speed: 0.0060s/iter; left time: 26.4334s
+Epoch: 3 cost time: 9.442615747451782
+Epoch: 3, Steps: 257 | Train Loss: 0.4586125 Vali Loss: 1.3024801 Test Loss: 0.4869126
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4263479
+	speed: 0.2486s/iter; left time: 1061.4163s
+	iters: 200, epoch: 4 | loss: 0.4194775
+	speed: 0.0057s/iter; left time: 23.6759s
+Epoch: 4 cost time: 9.300753831863403
+Epoch: 4, Steps: 257 | Train Loss: 0.4467089 Vali Loss: 1.2943158 Test Loss: 0.4906741
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.4713908
+	speed: 0.2485s/iter; left time: 997.0456s
+	iters: 200, epoch: 5 | loss: 0.4915830
+	speed: 0.0057s/iter; left time: 22.1530s
+Epoch: 5 cost time: 9.399584531784058
+Epoch: 5, Steps: 257 | Train Loss: 0.4362383 Vali Loss: 1.3088919 Test Loss: 0.4808293
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scgatedstar_sd2021_h661da02882<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.4912895898453613, mae:0.46630131654982954
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name gated_star --gate_mode vector --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\gated_star_etth1_h336_s2021.json"
+

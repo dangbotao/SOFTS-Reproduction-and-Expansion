@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_96', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=256, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='multi_core_routed', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=4, core_topk=2, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\multi_core_routed_etth1_h96_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spstocha_scmulticorerou_sd2022_hc2bc68dc70>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8449
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.4331217
+	speed: 0.0847s/iter; left time: 440.3132s
+	iters: 200, epoch: 1 | loss: 0.3626864
+	speed: 0.0050s/iter; left time: 25.5923s
+Epoch: 1 cost time: 9.176043033599854
+Epoch: 1, Steps: 265 | Train Loss: 0.3781024 Vali Loss: 0.7215309 Test Loss: 0.3872242
+Validation loss decreased (inf --> 0.721531).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.3786973
+	speed: 0.2379s/iter; left time: 1174.5029s
+	iters: 200, epoch: 2 | loss: 0.3454027
+	speed: 0.0053s/iter; left time: 25.6557s
+Epoch: 2 cost time: 8.878246307373047
+Epoch: 2, Steps: 265 | Train Loss: 0.3447253 Vali Loss: 0.6947013 Test Loss: 0.3844889
+Validation loss decreased (0.721531 --> 0.694701).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.3031396
+	speed: 0.2388s/iter; left time: 1115.5376s
+	iters: 200, epoch: 3 | loss: 0.3440976
+	speed: 0.0049s/iter; left time: 22.4635s
+Epoch: 3 cost time: 8.898857593536377
+Epoch: 3, Steps: 265 | Train Loss: 0.3334744 Vali Loss: 0.7005383 Test Loss: 0.3927400
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3057280
+	speed: 0.2395s/iter; left time: 1055.0935s
+	iters: 200, epoch: 4 | loss: 0.3214741
+	speed: 0.0050s/iter; left time: 21.6196s
+Epoch: 4 cost time: 8.932388305664062
+Epoch: 4, Steps: 265 | Train Loss: 0.3230156 Vali Loss: 0.7095184 Test Loss: 0.3957304
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.3125237
+	speed: 0.2387s/iter; left time: 988.3601s
+	iters: 200, epoch: 5 | loss: 0.2956318
+	speed: 0.0054s/iter; left time: 21.6993s
+Epoch: 5 cost time: 8.931827783584595
+Epoch: 5, Steps: 265 | Train Loss: 0.3140105 Vali Loss: 0.7086361 Test Loss: 0.4013728
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spstocha_scmulticorerou_sd2022_hc2bc68dc70<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.38448888179001733, mae:0.40289023286350323
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_96 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 96 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 256 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name multi_core_routed --num_cores 4 --core_topk 2 --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\multi_core_routed_etth1_h96_s2022.json"
+

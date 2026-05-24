@@ -1,0 +1,5 @@
+scheme_key,avg_duration_seconds,median_duration_seconds,tasks,runtime_ratio_vs_original,short
+decomp_linear_gated,45.012458333333335,38.638000000000005,24,1.4658914970615653,Linear gated
+decomp_linear_gated_k97,50.98429166666667,44.4755,24,1.6603723148026277,Linear gated k97
+decomp_residual_linear_gated,81.90158333333333,69.0335,24,2.667235673180389,Residual linear gated
+original,30.706541666666666,26.628500000000003,24,1.0,Original

@@ -1,0 +1,531 @@
+{
+  "suite": "table3",
+  "generated_at": "2026-04-13T12:38:12Z",
+  "total_specs": 20,
+  "completed_specs": 0,
+  "failed_specs": [],
+  "missing_specs": [
+    {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "mode": "w/o STAR"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "mode": "Mean"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "mode": "Max"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "mode": "Weighted"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 96,
+      "mode": "Stochastic"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "mode": "w/o STAR"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "mode": "Mean"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "mode": "Max"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "mode": "Weighted"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 192,
+      "mode": "Stochastic"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "mode": "w/o STAR"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "mode": "Mean"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "mode": "Max"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "mode": "Weighted"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 336,
+      "mode": "Stochastic"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "mode": "w/o STAR"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "mode": "Mean"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "mode": "Max"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "mode": "Weighted"
+    },
+    {
+      "dataset": "ETTh2",
+      "horizon": 720,
+      "mode": "Stochastic"
+    }
+  ],
+  "rows": [
+    {
+      "dataset": "ECL",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.187,
+        "mae": 0.273
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ECL",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.174,
+        "mae": 0.266
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ECL",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.18,
+        "mae": 0.27
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ECL",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.184,
+        "mae": 0.275
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ECL",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.174,
+        "mae": 0.264
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Traffic",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.442,
+        "mae": 0.281
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Traffic",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.42,
+        "mae": 0.277
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Traffic",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.406,
+        "mae": 0.271
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Traffic",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.44,
+        "mae": 0.292
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Traffic",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.409,
+        "mae": 0.267
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Weather",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.261,
+        "mae": 0.281
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Weather",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.261,
+        "mae": 0.281
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Weather",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.259,
+        "mae": 0.28
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Weather",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.263,
+        "mae": 0.284
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Weather",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.255,
+        "mae": 0.278
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Solar",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.247,
+        "mae": 0.272
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Solar",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.234,
+        "mae": 0.262
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Solar",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.246,
+        "mae": 0.269
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Solar",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.264,
+        "mae": 0.28
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "Solar",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.229,
+        "mae": 0.256
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ETTh2",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.381,
+        "mae": 0.406
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ETTh2",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.379,
+        "mae": 0.404
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ETTh2",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.379,
+        "mae": 0.401
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ETTh2",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.379,
+        "mae": 0.403
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "ETTh2",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.373,
+        "mae": 0.4
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "PEMS04",
+      "mode_key": "ci",
+      "mode_label": "w/o STAR",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.143,
+        "mae": 0.245
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "PEMS04",
+      "mode_key": "mean",
+      "mode_label": "Mean",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.106,
+        "mae": 0.212
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "PEMS04",
+      "mode_key": "max",
+      "mode_label": "Max",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.116,
+        "mae": 0.223
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "PEMS04",
+      "mode_key": "weighted",
+      "mode_label": "Weighted",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.109,
+        "mae": 0.218
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    },
+    {
+      "dataset": "PEMS04",
+      "mode_key": "stochastic",
+      "mode_label": "Stochastic",
+      "completed_horizons": 0,
+      "expected_horizons": 0,
+      "paper_avg": {
+        "mse": 0.102,
+        "mae": 0.208
+      },
+      "actual_avg": null,
+      "mse_abs_diff": null,
+      "mae_abs_diff": null
+    }
+  ]
+}

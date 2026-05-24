@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_96_336', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='multi_scale_patch', embedding_mode='multi_scale_patch', patch_sizes='8,16,24', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\multi_scale_patch_etth2_h336_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth2_etth296336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scmultiscalepa_sd2022_hea23b95c83>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.4344493
+	speed: 0.0867s/iter; left time: 437.2960s
+	iters: 200, epoch: 1 | loss: 0.7488539
+	speed: 0.0078s/iter; left time: 38.2967s
+Epoch: 1 cost time: 9.772336483001709
+Epoch: 1, Steps: 257 | Train Loss: 0.6905255 Vali Loss: 0.3759193 Test Loss: 0.4397867
+Validation loss decreased (inf --> 0.375919).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.7814372
+	speed: 0.2420s/iter; left time: 1157.6480s
+	iters: 200, epoch: 2 | loss: 0.5771837
+	speed: 0.0077s/iter; left time: 36.2845s
+Epoch: 2 cost time: 9.480130672454834
+Epoch: 2, Steps: 257 | Train Loss: 0.6727117 Vali Loss: 0.3757194 Test Loss: 0.4307294
+Validation loss decreased (0.375919 --> 0.375719).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.6042495
+	speed: 0.2386s/iter; left time: 1080.0320s
+	iters: 200, epoch: 3 | loss: 0.6437846
+	speed: 0.0076s/iter; left time: 33.6574s
+Epoch: 3 cost time: 9.297053813934326
+Epoch: 3, Steps: 257 | Train Loss: 0.6373794 Vali Loss: 0.3771305 Test Loss: 0.4418812
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.8076402
+	speed: 0.2369s/iter; left time: 1011.6626s
+	iters: 200, epoch: 4 | loss: 0.5914548
+	speed: 0.0080s/iter; left time: 33.3080s
+Epoch: 4 cost time: 9.502978801727295
+Epoch: 4, Steps: 257 | Train Loss: 0.6005169 Vali Loss: 0.4066479 Test Loss: 0.4651915
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.7447210
+	speed: 0.2408s/iter; left time: 966.4439s
+	iters: 200, epoch: 5 | loss: 0.5990494
+	speed: 0.0077s/iter; left time: 30.2417s
+Epoch: 5 cost time: 9.329559803009033
+Epoch: 5, Steps: 257 | Train Loss: 0.5847079 Vali Loss: 0.4043548 Test Loss: 0.4433495
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth2_etth296336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scmultiscalepa_sd2022_hea23b95c83<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.4307294045543858, mae:0.43827621847800985
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_336 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 336 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name multi_scale_patch --embedding_mode multi_scale_patch --patch_sizes 8,16,24 --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\multi_scale_patch_etth2_h336_s2022.json"
+

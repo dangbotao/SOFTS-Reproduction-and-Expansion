@@ -1,0 +1,15 @@
+experiment,path,completed_specs,failed,missing,scope,key_result
+Main reproduction,main/summary.json,48,0,0,12 dataset groups x 4 horizons; original SOFTS stochastic,close datasets 12/12
+Table 3 ablation,table3/summary.json,120,0,0,6 datasets x 4 horizons x 5 STAR/pooling modes,ablation rows 30; completed 120/120
+ETT Stage 1 screening,ett_stage1/summary.json,216,0,0,"ETT datasets, pred_len 96/336, 3 seeds, 9 candidate ideas","Decomposition-SOFTS: +0.4098%, win 41.67%"
+Stage 2 initial smoke,ett_stage2/smoke_summary.json,24,0,0,ETTh2/ETTm1 smoke over combined ideas,"Decomposition + Gated-STAR: +0.6619%, win 50.00%"
+Linear decomposition smoke,decomp_linear_smoke/smoke_summary.json,12,0,0,linear trend branch and gated fusion smoke,"Decomposition + Linear Trend: +1.5122%, win 25.00%"
+ETTh2 multiseed check,decomp_linear_etth2_multiseed/smoke_summary.json,9,0,0,"ETTh2 seq336 pred720, 3 seeds","Decomposition + Linear Trend + Gated-STAR: +9.0716%, win 100.00%"
+Decomposition search v2,decomp_search_v2/smoke_summary.json,32,0,0,"fusion/kernels/channel-linear variants, single seed","Decomp Linear Gated k49: +0.8237%, win 75.00%"
+Decomposition search v2 multiseed,decomp_search_v2_multiseed/smoke_summary.json,48,0,0,"k25/k49/seasonal variants, 3 seeds","Decomposition + Linear Trend + Gated-STAR: +0.8764%, win 33.33%"
+Kernel k97 search,decomp_kernel_search/smoke_summary.json,24,0,0,k49/k97 trend and gated variants,"Decomp Linear Gated k97: +1.1718%, win 75.00%"
+Kernel k97 multiseed,decomp_kernel_k97_multiseed/smoke_summary.json,36,0,0,k97 validation with 3 seeds,"Decomp Linear Gated k97: +0.7210%, win 50.00%"
+Multi-kernel search,decomp_multikernel_search/smoke_summary.json,20,0,0,multi-kernel decomposition variants,"Decomp Linear Gated k97: +1.1718%, win 75.00%"
+Residual-blend search,decomp_residual_search/smoke_summary.json,20,0,0,static residual forecast fusion variants,"Decomp Linear Gated k97: +1.1718%, win 75.00%"
+Residual-blend multiseed,decomp_residual_k25_multiseed/smoke_summary.json,24,0,0,residual k25 validation with 3 seeds,"Decomp Residual-Blend Linear Gated: +0.2270%, win 66.67%"
+Focused full subset,focused_full_subset/summary.json,96,0,0,ETTh1/ETTh2/ETTm1/ETTm2 x seq_len 336/512 x pred_len 720 x 3 seeds,"Decomp Linear Gated k97: +2.5863%, win 66.67%"

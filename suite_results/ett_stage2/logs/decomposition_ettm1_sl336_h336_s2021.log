@@ -1,0 +1,29 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm1_336_336', model='SOFTS', data='ETTm1', root_path='./dataset/ETT-small/', data_path='ETTm1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', branch_fusion='sum', collect_diagnostics=False, num_workers=4, itr=1, train_epochs=50, batch_size=16, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage2\\metrics\\decomposition_ettm1_sl336_h336_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_ettm1_ettm1336336_fm_sl336_ll48_pl336_dm128_el2_imstar_spstocha_scdecompositio_sd2021_hffe2ac695f>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 33889
+val 11185
+test 11185
+Traceback (most recent call last):
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py", line 244, in <module>
+    main()
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py", line 232, in main
+    train(args)
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py", line 215, in train
+    exp.train(setting)
+  File "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\exp\exp_long_term_forecasting.py", line 106, in train
+    for i, (batch_x, batch_y, batch_x_mark, batch_y_mark) in enumerate(train_loader):
+  File "D:\deep learning\envs\5020\lib\site-packages\torch\utils\data\dataloader.py", line 494, in __iter__
+    return self._get_iterator()
+  File "D:\deep learning\envs\5020\lib\site-packages\torch\utils\data\dataloader.py", line 427, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+  File "D:\deep learning\envs\5020\lib\site-packages\torch\utils\data\dataloader.py", line 1131, in __init__
+    self._worker_result_queue = multiprocessing_context.Queue()  # type: ignore[var-annotated]
+  File "D:\deep learning\envs\5020\lib\multiprocessing\context.py", line 103, in Queue
+    return Queue(maxsize, ctx=self.get_context())
+  File "D:\deep learning\envs\5020\lib\multiprocessing\queues.py", line 42, in __init__
+    self._reader, self._writer = connection.Pipe(duplex=False)
+  File "D:\deep learning\envs\5020\lib\multiprocessing\connection.py", line 558, in Pipe
+    h2 = _winapi.CreateFile(
+PermissionError: [WinError 5] ¾Ü¾ø·ÃÎÊ¡£

@@ -1,0 +1,88 @@
+{
+  "suite": "ett_stage2",
+  "phase": "smoke",
+  "generated_at": "2026-04-17T18:42:12Z",
+  "completed_specs": 24,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_gated",
+      "scheme_label": "Decomposition + Gated-STAR",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4151719835464532,
+      "avg_mae": 0.42727014676799474,
+      "avg_rel_mse_improvement": 0.0066194485003266985,
+      "avg_rel_mae_improvement": 0.004838227103700481,
+      "win_rate": 0.5,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4178545332872128,
+      "avg_mae": 0.42943385046770655,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomposition",
+      "scheme_label": "Decomposition-SOFTS",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4192931144858558,
+      "avg_mae": 0.42990675042047954,
+      "avg_rel_mse_improvement": -0.003448955297338846,
+      "avg_rel_mae_improvement": -0.0011035700825054384,
+      "win_rate": 0.25,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "gated_star",
+      "scheme_label": "Gated-STAR",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.420264232658575,
+      "avg_mae": 0.4308575492923798,
+      "avg_rel_mse_improvement": -0.005770190459743044,
+      "avg_rel_mae_improvement": -0.0033132111234216487,
+      "win_rate": 0.25,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_frequency",
+      "scheme_label": "Decomposition + Frequency-aware Inverted Embedding",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.42720160063101875,
+      "avg_mae": 0.43468381974270764,
+      "avg_rel_mse_improvement": -0.022098990149684528,
+      "avg_rel_mae_improvement": -0.01231323582794814,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "light_temporal",
+      "scheme_label": "Light Temporal Encoder + STAR",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.42883370296880113,
+      "avg_mae": 0.4387904199235118,
+      "avg_rel_mse_improvement": -0.02592236191896832,
+      "avg_rel_mae_improvement": -0.02149499263160282,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    }
+  ]
+}

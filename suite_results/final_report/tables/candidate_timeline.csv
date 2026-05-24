@@ -1,0 +1,50 @@
+stage_order,stage,stage_desc,scheme_key,scheme_label,short,completed_tasks,expected_tasks,avg_mse,avg_mae,avg_rel_mse_improvement,avg_rel_mae_improvement,win_rate,seed_std,accepted
+1,Stage2 smoke,初始二阶段 smoke,decomp_gated,Decomposition + Gated-STAR,Decomp + Gated,4,4,0.4151719835464532,0.42727014676799474,0.0066194485003266985,0.004838227103700481,0.5,0.0,False
+1,Stage2 smoke,初始二阶段 smoke,original,Original SOFTS,Original,4,4,0.4178545332872128,0.42943385046770655,0.0,0.0,0.0,0.0,False
+1,Stage2 smoke,初始二阶段 smoke,decomposition,Decomposition-SOFTS,Decomposition,4,4,0.4192931144858558,0.42990675042047954,-0.003448955297338846,-0.0011035700825054384,0.25,0.0,False
+1,Stage2 smoke,初始二阶段 smoke,gated_star,Gated-STAR,Gated-STAR,4,4,0.420264232658575,0.4308575492923798,-0.005770190459743044,-0.0033132111234216487,0.25,0.0,False
+1,Stage2 smoke,初始二阶段 smoke,decomp_frequency,Decomposition + Frequency-aware Inverted Embedding,Decomp + Frequency,4,4,0.42720160063101875,0.43468381974270764,-0.022098990149684528,-0.01231323582794814,0.0,0.0,False
+1,Stage2 smoke,初始二阶段 smoke,light_temporal,Light Temporal Encoder + STAR,Light temporal,4,4,0.42883370296880113,0.4387904199235118,-0.02592236191896832,-0.02149499263160282,0.0,0.0,False
+2,Linear smoke,线性趋势分支 smoke,decomp_linear_trend,Decomposition + Linear Trend,Linear trend,4,4,0.41207709152453814,0.4235450419123087,0.015122404878837894,0.013821940544023506,0.25,0.0,False
+2,Linear smoke,线性趋势分支 smoke,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+2,Linear smoke,线性趋势分支 smoke,original,Original SOFTS,Original,4,4,0.4184089474062474,0.4298071048457719,0.0,0.0,0.0,0.0,False
+3,ETTh2 multiseed,ETTh2 长预测多 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,3,3,0.37990751415238266,0.4212709082123602,0.09071627071827382,0.0526106560153007,1.0,0.015746870715532664,True
+3,ETTh2 multiseed,ETTh2 长预测多 seed,decomp_linear_trend,Decomposition + Linear Trend,Linear trend,3,3,0.3913675739444113,0.42967812999905985,0.06320933418883173,0.03358791502584707,1.0,0.027393576235451113,True
+3,ETTh2 multiseed,ETTh2 长预测多 seed,original,Original SOFTS,Original,3,3,0.41782319808693996,0.44467164214040217,0.0,0.0,0.0,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_seasonal_gated,Decomp Linear Seasonal-Gated,Seasonal gated,4,4,0.4136196778011807,0.42472991462559634,0.011641033303931547,0.01115487525287456,0.5,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_gated_k13,Decomp Linear Gated k13,Linear gated k13,4,4,0.4145727605631937,0.423937445915222,0.00941756448653859,0.012984948877128057,0.5,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_gated_k49,Decomp Linear Gated k49,Linear gated k49,4,4,0.4150214686420533,0.42649585243649407,0.00823695013504692,0.007441711156184461,0.75,0.0,True
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_channel_linear_gated,Decomp Channel-Linear Gated,Channel-linear gated,4,4,0.4152349821200496,0.4254652070972072,0.007828115926929172,0.009431733907435229,0.5,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_linear_static_seasonal,Decomp Linear Static Seasonal-Gated,Static seasonal gated,4,4,0.4153126250974424,0.42573368764330466,0.007661059935446578,0.00872629307431649,0.25,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,original,Original SOFTS,Original,4,4,0.4184089474062474,0.4298071048457719,0.0,0.0,0.0,0.0,False
+4,Search v2 single,融合/通道线性/静态门控单 seed,decomp_channel_linear_seasonal,Decomp Channel-Linear Seasonal-Gated,Channel-linear seasonal,4,4,0.41967431684252526,0.4278520261537587,-0.0026142955612070574,0.0039044874854602682,0.25,0.0,False
+5,Search v2 multiseed,k25/k49/seasonal 多 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,12,12,0.4142486115410154,0.42509251485706845,0.008764369245822466,0.007714350970369606,0.3333333333333333,0.004237164319883122,False
+5,Search v2 multiseed,k25/k49/seasonal 多 seed,decomp_linear_gated_k49,Decomp Linear Gated k49,Linear gated k49,12,12,0.41455527713560375,0.4259615202109524,0.00796801327674987,0.005906683182854702,0.5,0.0016930548325213184,False
+5,Search v2 multiseed,k25/k49/seasonal 多 seed,decomp_linear_seasonal_gated,Decomp Linear Seasonal-Gated,Seasonal gated,12,12,0.415161704257215,0.4255749816965898,0.00663482867369932,0.006590303672189641,0.3333333333333333,0.004273784420673012,False
+5,Search v2 multiseed,k25/k49/seasonal 多 seed,original,Original SOFTS,Original,12,12,0.4178589289053627,0.4286342211868493,0.0,0.0,0.0,0.0,False
+6,Kernel single,k49/k97 单 seed,decomp_linear_trend,Decomposition + Linear Trend,Linear trend,4,4,0.41207709152453814,0.4235450419123087,0.015122404878837894,0.013821940544023506,0.25,0.0,False
+6,Kernel single,k49/k97 单 seed,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,4,4,0.41356435677143244,0.42604619212094563,0.011718433527142885,0.00861625777415314,0.75,0.0,True
+6,Kernel single,k49/k97 单 seed,decomp_linear_gated_k49,Decomp Linear Gated k49,Linear gated k49,4,4,0.4150214686420533,0.42649585243649407,0.00823695013504692,0.007441711156184461,0.75,0.0,True
+6,Kernel single,k49/k97 单 seed,decomp_linear_trend_k97,Decomp Linear Trend k97,Linear trend k97,4,4,0.41507734432421456,0.42577359136182846,0.007901106814916365,0.009090390127610783,0.75,0.0,True
+6,Kernel single,k49/k97 单 seed,decomp_linear_trend_k49,Decomp Linear Trend k49,Linear trend k49,4,4,0.4172626205442267,0.42717503217528363,0.0027408089144742294,0.005669867283193034,0.25,0.0,False
+6,Kernel single,k49/k97 单 seed,original,Original SOFTS,Original,4,4,0.4184089474062474,0.4298071048457719,0.0,0.0,0.0,0.0,False
+7,Kernel k97 multiseed,k97 多 seed,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,12,12,0.41483847934393225,0.4265878456758889,0.007209713702622793,0.004640628478803023,0.5,0.004743415089064627,False
+7,Kernel k97 multiseed,k97 多 seed,decomp_linear_trend_k97,Decomp Linear Trend k97,Linear trend k97,12,12,0.41533732747941393,0.42654918974910416,0.005928206026419523,0.004652616677443498,0.5833333333333334,0.0017776995735841721,False
+7,Kernel k97 multiseed,k97 多 seed,original,Original SOFTS,Original,12,12,0.4178589289053627,0.4286342211868493,0.0,0.0,0.0,0.0,False
+8,Multi-kernel single,多核分解单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+8,Multi-kernel single,多核分解单 seed,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,4,4,0.41356435677143244,0.42604619212094563,0.011718433527142885,0.00861625777415314,0.75,0.0,True
+8,Multi-kernel single,多核分解单 seed,decomp_multikernel_linear_gated,Decomp Multi-Kernel Linear Gated,Multi-kernel gated,4,4,0.41466493024130135,0.42635745364505623,0.009045996798267788,0.007766776097499373,0.75,0.0,True
+8,Multi-kernel single,多核分解单 seed,decomp_multikernel_linear,Decomp Multi-Kernel Linear Trend,Multi-kernel trend,4,4,0.4158655096969297,0.426210877469407,0.006066998718312187,0.00798113978460155,0.25,0.0,False
+8,Multi-kernel single,多核分解单 seed,original,Original SOFTS,Original,4,4,0.4184089474062474,0.4298071048457719,0.0,0.0,0.0,0.0,False
+9,Residual single,残差预测融合单 seed,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,4,4,0.4128560965290099,0.4244709631570456,0.013379081466099094,0.011771180843927148,0.5,0.0,False
+9,Residual single,残差预测融合单 seed,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,4,4,0.41356435677143244,0.42604619212094563,0.011718433527142885,0.00861625777415314,0.75,0.0,True
+9,Residual single,残差预测融合单 seed,decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,Residual linear gated,4,4,0.4147393036934418,0.42699296648787305,0.009085427043074003,0.006240225924752211,0.75,0.0,True
+9,Residual single,残差预测融合单 seed,original,Original SOFTS,Original,4,4,0.4184089474062474,0.4298071048457719,0.0,0.0,0.0,0.0,False
+9,Residual single,残差预测融合单 seed,decomp_residual_linear_gated_k97,Decomp Residual-Blend Linear Gated k97,Residual gated k97,4,4,0.42267603931002945,0.43185728411783475,-0.009847897662813434,-0.004815341174624878,0.5,0.0,False
+10,Residual multiseed,残差预测融合多 seed,decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,Residual linear gated,12,12,0.41706883624780694,0.42800575519662293,0.0022700440717926553,0.001335745871383745,0.6666666666666666,0.0061949496095574565,True
+10,Residual multiseed,残差预测融合多 seed,original,Original SOFTS,Original,12,12,0.4178589289053627,0.4286342211868493,0.0,0.0,0.0,0.0,False
+11,Focused full,最终 focused full subset,decomp_linear_gated,Decomposition + Linear Trend + Gated-STAR,Linear gated,24,24,0.43125945281734146,0.44120126213744204,0.026520101125780737,0.019625685085780508,0.5416666666666666,0.01261452162632101,False
+11,Focused full,最终 focused full subset,decomp_linear_gated_k97,Decomp Linear Gated k97,Linear gated k97,24,24,0.4307192828479761,0.44117377913409955,0.02586253861792455,0.01875690335449443,0.6666666666666666,0.01931761146637587,True
+11,Focused full,最终 focused full subset,original,Original SOFTS,Original,24,24,0.4426975012154356,0.4498636664999529,0.0,0.0,0.0,0.0,False
+11,Focused full,最终 focused full subset,decomp_residual_linear_gated,Decomp Residual-Blend Linear Gated,Residual linear gated,24,24,0.4527934376194193,0.45350515583909845,-0.020656922177988292,-0.007072934252060108,0.5416666666666666,0.00962975548165531,False

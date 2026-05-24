@@ -1,0 +1,8 @@
+usage: run_ett_stage2.py [-h] --phase {smoke,full,summary-only} [--resume]
+                         [--dry-run] [--schemes [SCHEMES ...]]
+                         [--datasets [DATASETS ...]]
+                         [--seq-lens [SEQ_LENS ...]]
+                         [--pred-lens [PRED_LENS ...]] [--seeds [SEEDS ...]]
+                         [--output-root OUTPUT_ROOT]
+                         [--python-executable PYTHON_EXECUTABLE]
+run_ett_stage2.py: error: unrecognized arguments: learning\envs\5020\python.exe

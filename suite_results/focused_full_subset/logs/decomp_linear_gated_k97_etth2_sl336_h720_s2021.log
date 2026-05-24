@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh2_336_720', model='SOFTS', data='ETTh2', root_path='./dataset/ETT-small/', data_path='ETTh2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=97, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_linear_gated_k97', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='vector', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', moving_avg_kernels='25,49,97', trend_branch_mode='linear', branch_fusion='gated', forecast_fusion_mode='none', forecast_fusion_init=-2.0, collect_diagnostics=True, num_workers=0, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\focused_full_subset\\metrics\\decomp_linear_gated_k97_etth2_sl336_h720_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth2_etth2336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_scdecomplinear_sd2021_h887ecb5219>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7585
+val 2161
+test 2161
+	iters: 100, epoch: 1 | loss: 0.7635107
+	speed: 0.0190s/iter; left time: 88.6113s
+	iters: 200, epoch: 1 | loss: 0.7580134
+	speed: 0.0090s/iter; left time: 40.8645s
+Epoch: 1 cost time: 2.497485399246216
+Epoch: 1, Steps: 238 | Train Loss: 0.8205996 Vali Loss: 0.5992796 Test Loss: 0.4041785
+Validation loss decreased (inf --> 0.599280).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.6966091
+	speed: 0.0183s/iter; left time: 81.1004s
+	iters: 200, epoch: 2 | loss: 0.6549628
+	speed: 0.0090s/iter; left time: 39.0430s
+Epoch: 2 cost time: 2.1266298294067383
+Epoch: 2, Steps: 238 | Train Loss: 0.7558510 Vali Loss: 0.5207651 Test Loss: 0.4085834
+Validation loss decreased (0.599280 --> 0.520765).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.8437052
+	speed: 0.0181s/iter; left time: 75.7998s
+	iters: 200, epoch: 3 | loss: 1.1974926
+	speed: 0.0090s/iter; left time: 36.9119s
+Epoch: 3 cost time: 2.1276886463165283
+Epoch: 3, Steps: 238 | Train Loss: 0.7125914 Vali Loss: 0.5237093 Test Loss: 0.4290625
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.9613042
+	speed: 0.0183s/iter; left time: 72.3691s
+	iters: 200, epoch: 4 | loss: 0.5189290
+	speed: 0.0089s/iter; left time: 34.3523s
+Epoch: 4 cost time: 2.1401143074035645
+Epoch: 4, Steps: 238 | Train Loss: 0.6835968 Vali Loss: 0.5313631 Test Loss: 0.4410836
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.4804023
+	speed: 0.0181s/iter; left time: 67.0606s
+	iters: 200, epoch: 5 | loss: 0.6180288
+	speed: 0.0090s/iter; left time: 32.5596s
+Epoch: 5 cost time: 2.131955862045288
+Epoch: 5, Steps: 238 | Train Loss: 0.6609324 Vali Loss: 0.5344879 Test Loss: 0.4370706
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth2_etth2336720_fm_sl336_ll48_pl720_dm128_el2_imstar_spstocha_scdecomplinear_sd2021_h887ecb5219<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.4085834403106428, mae:0.4350868025238676
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh2.csv --model_id ETTh2_96_720 --model SOFTS --data ETTh2 --features M --seq_len 96 --pred_len 720 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh2_336_720 --seq_len 336 --label_len 48 --pred_len 720 --num_workers 0 --scheme_name decomp_linear_gated_k97 --decomposition_mode moving_avg --moving_avg 97 --trend_branch_mode linear --gate_mode vector --branch_fusion gated --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\focused_full_subset\metrics\decomp_linear_gated_k97_etth2_sl336_h720_s2021.json" --collect_diagnostics
+

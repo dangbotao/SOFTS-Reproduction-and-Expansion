@@ -1,0 +1,44 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_720', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=720, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', branch_fusion='sum', collect_diagnostics=False, num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage2\\metrics\\decomposition_etth1_sl96_h720_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth196720_fm_sl96_ll48_pl720_dm256_el1_imstar_spstocha_scdecompositio_sd2022_h94d6dc468b>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7825
+val 2161
+test 2161
+	iters: 100, epoch: 1 | loss: 0.7863161
+	speed: 0.0875s/iter; left time: 420.0488s
+	iters: 200, epoch: 1 | loss: 0.5890394
+	speed: 0.0075s/iter; left time: 35.4854s
+Epoch: 1 cost time: 9.72174596786499
+Epoch: 1, Steps: 245 | Train Loss: 0.6397769 Vali Loss: 1.5686430 Test Loss: 0.5325870
+Validation loss decreased (inf --> 1.568643).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.5199783
+	speed: 0.2438s/iter; left time: 1110.8820s
+	iters: 200, epoch: 2 | loss: 0.6778115
+	speed: 0.0075s/iter; left time: 33.5421s
+Epoch: 2 cost time: 9.500749826431274
+Epoch: 2, Steps: 245 | Train Loss: 0.5937973 Vali Loss: 1.5708583 Test Loss: 0.5541477
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.6313849
+	speed: 0.2466s/iter; left time: 1063.1959s
+	iters: 200, epoch: 3 | loss: 0.5748674
+	speed: 0.0076s/iter; left time: 31.8420s
+Epoch: 3 cost time: 9.73240876197815
+Epoch: 3, Steps: 245 | Train Loss: 0.5706821 Vali Loss: 1.6098217 Test Loss: 0.6025537
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.5505251
+	speed: 0.2422s/iter; left time: 984.9280s
+	iters: 200, epoch: 4 | loss: 0.5771034
+	speed: 0.0077s/iter; left time: 30.6845s
+Epoch: 4 cost time: 9.395188093185425
+Epoch: 4, Steps: 245 | Train Loss: 0.5473058 Vali Loss: 1.6118277 Test Loss: 0.6038285
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth196720_fm_sl96_ll48_pl720_dm256_el1_imstar_spstocha_scdecompositio_sd2022_h94d6dc468b<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.5325870368283195, mae:0.5051304709299027
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_720 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 720 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh1_96_720 --seq_len 96 --label_len 48 --pred_len 720 --scheme_name decomposition --decomposition_mode moving_avg --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage2\metrics\decomposition_etth1_sl96_h720_s2022.json"
+

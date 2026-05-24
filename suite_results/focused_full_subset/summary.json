@@ -1,0 +1,62 @@
+{
+  "suite": "ett_stage2",
+  "phase": "full",
+  "generated_at": "2026-05-07T06:53:51Z",
+  "completed_specs": 96,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_linear_gated",
+      "scheme_label": "Decomposition + Linear Trend + Gated-STAR",
+      "completed_tasks": 24,
+      "expected_tasks": 24,
+      "avg_mse": 0.43125945281734146,
+      "avg_mae": 0.44120126213744204,
+      "avg_rel_mse_improvement": 0.026520101125780737,
+      "avg_rel_mae_improvement": 0.019625685085780508,
+      "win_rate": 0.5416666666666666,
+      "seed_std": 0.01261452162632101,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_linear_gated_k97",
+      "scheme_label": "Decomp Linear Gated k97",
+      "completed_tasks": 24,
+      "expected_tasks": 24,
+      "avg_mse": 0.4307192828479761,
+      "avg_mae": 0.44117377913409955,
+      "avg_rel_mse_improvement": 0.02586253861792455,
+      "avg_rel_mae_improvement": 0.01875690335449443,
+      "win_rate": 0.6666666666666666,
+      "seed_std": 0.01931761146637587,
+      "accepted": true
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 24,
+      "expected_tasks": 24,
+      "avg_mse": 0.4426975012154356,
+      "avg_mae": 0.4498636664999529,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_residual_linear_gated",
+      "scheme_label": "Decomp Residual-Blend Linear Gated",
+      "completed_tasks": 24,
+      "expected_tasks": 24,
+      "avg_mse": 0.4527934376194193,
+      "avg_mae": 0.45350515583909845,
+      "avg_rel_mse_improvement": -0.020656922177988292,
+      "avg_rel_mae_improvement": -0.007072934252060108,
+      "win_rate": 0.5416666666666666,
+      "seed_std": 0.00962975548165531,
+      "accepted": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+scheme_key,scheme_label,dataset,seq_len,pred_len,seed,original_mse,original_mae,scheme_mse,scheme_mae,delta_mse,delta_mae,rel_mse_improvement,rel_mae_improvement

@@ -1,0 +1,478 @@
+{
+  "suite": "main",
+  "generated_at": "2026-04-14T09:04:39Z",
+  "total_specs": 48,
+  "completed_specs": 48,
+  "failed_specs": [],
+  "missing_specs": [],
+  "dataset_summaries": [
+    {
+      "dataset": "ETTm1",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.393,
+        "mae": 0.402
+      },
+      "actual_avg": {
+        "mse": 0.4002436566027044,
+        "mae": 0.40667137582819807
+      },
+      "mse_abs_diff": 0.007244,
+      "mae_abs_diff": 0.004671,
+      "avg_thresholds": {
+        "mse": 0.01965,
+        "mae": 0.020100000000000003
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "ETTm2",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.287,
+        "mae": 0.33
+      },
+      "actual_avg": {
+        "mse": 0.291784949939326,
+        "mae": 0.3324797164929937
+      },
+      "mse_abs_diff": 0.004785,
+      "mae_abs_diff": 0.00248,
+      "avg_thresholds": {
+        "mse": 0.01435,
+        "mae": 0.0165
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "ETTh1",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.449,
+        "mae": 0.443
+      },
+      "actual_avg": {
+        "mse": 0.4490150307864944,
+        "mae": 0.4433645964555305
+      },
+      "mse_abs_diff": 1.5e-05,
+      "mae_abs_diff": 0.000365,
+      "avg_thresholds": {
+        "mse": 0.02245,
+        "mae": 0.022150000000000003
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "ETTh2",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.373,
+        "mae": 0.4
+      },
+      "actual_avg": {
+        "mse": 0.37923096675954693,
+        "mae": 0.40432343057960063
+      },
+      "mse_abs_diff": 0.006231,
+      "mae_abs_diff": 0.004323,
+      "avg_thresholds": {
+        "mse": 0.01865,
+        "mae": 0.020000000000000004
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "ECL",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.174,
+        "mae": 0.264
+      },
+      "actual_avg": {
+        "mse": 0.1748882630180971,
+        "mae": 0.26546402635741495
+      },
+      "mse_abs_diff": 0.000888,
+      "mae_abs_diff": 0.001464,
+      "avg_thresholds": {
+        "mse": 0.01,
+        "mae": 0.013200000000000002
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "Traffic",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.409,
+        "mae": 0.267
+      },
+      "actual_avg": {
+        "mse": 0.40926466395164984,
+        "mae": 0.26718479806977713
+      },
+      "mse_abs_diff": 0.000265,
+      "mae_abs_diff": 0.000185,
+      "avg_thresholds": {
+        "mse": 0.02045,
+        "mae": 0.01335
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "Weather",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.255,
+        "mae": 0.278
+      },
+      "actual_avg": {
+        "mse": 0.2572482476828529,
+        "mae": 0.27921055649898635
+      },
+      "mse_abs_diff": 0.002248,
+      "mae_abs_diff": 0.001211,
+      "avg_thresholds": {
+        "mse": 0.012750000000000001,
+        "mae": 0.013900000000000003
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "Solar",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.229,
+        "mae": 0.256
+      },
+      "actual_avg": {
+        "mse": 0.23157868083362312,
+        "mae": 0.25825268108798394
+      },
+      "mse_abs_diff": 0.002579,
+      "mae_abs_diff": 0.002253,
+      "avg_thresholds": {
+        "mse": 0.011450000000000002,
+        "mae": 0.0128
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "PEMS03",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.104,
+        "mae": 0.21
+      },
+      "actual_avg": {
+        "mse": 0.10619411235926887,
+        "mae": 0.21337221452974042
+      },
+      "mse_abs_diff": 0.002194,
+      "mae_abs_diff": 0.003372,
+      "avg_thresholds": {
+        "mse": 0.01,
+        "mae": 0.0105
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "PEMS04",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.102,
+        "mae": 0.208
+      },
+      "actual_avg": {
+        "mse": 0.10280015732072922,
+        "mae": 0.20809530885071853
+      },
+      "mse_abs_diff": 0.0008,
+      "mae_abs_diff": 9.5e-05,
+      "avg_thresholds": {
+        "mse": 0.01,
+        "mae": 0.0104
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "PEMS07",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.086,
+        "mae": 0.184
+      },
+      "actual_avg": {
+        "mse": 0.08827962238362831,
+        "mae": 0.1859493138790459
+      },
+      "mse_abs_diff": 0.00228,
+      "mae_abs_diff": 0.001949,
+      "avg_thresholds": {
+        "mse": 0.01,
+        "mae": 0.01
+      },
+      "close_reproduction": true
+    },
+    {
+      "dataset": "PEMS08",
+      "completed_horizons": 4,
+      "expected_horizons": 4,
+      "paper_avg": {
+        "mse": 0.138,
+        "mae": 0.22
+      },
+      "actual_avg": {
+        "mse": 0.14351879910040138,
+        "mae": 0.22588453332484326
+      },
+      "mse_abs_diff": 0.005519,
+      "mae_abs_diff": 0.005885,
+      "avg_thresholds": {
+        "mse": 0.01,
+        "mae": 0.011000000000000001
+      },
+      "close_reproduction": true
+    }
+  ],
+  "abnormal_horizons": [],
+  "robustness_outliers": [
+    {
+      "dataset": "ETTm1",
+      "horizon": 96,
+      "paper": {
+        "mse": 0.325,
+        "mse_std": 0.002,
+        "mae": 0.361,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.32820691049229395,
+        "mae": 0.3642521721998503,
+        "num_samples": 11425
+      }
+    },
+    {
+      "dataset": "ETTm1",
+      "horizon": 336,
+      "paper": {
+        "mse": 0.405,
+        "mse_std": 0.004,
+        "mae": 0.412,
+        "mae_std": 0.003
+      },
+      "actual": {
+        "mse": 0.4136424054990776,
+        "mae": 0.4163437201127337,
+        "num_samples": 11185
+      }
+    },
+    {
+      "dataset": "ETTm1",
+      "horizon": 720,
+      "paper": {
+        "mse": 0.466,
+        "mse_std": 0.004,
+        "mae": 0.447,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.4837425005633504,
+        "mae": 0.45539844645889654,
+        "num_samples": 10801
+      }
+    },
+    {
+      "dataset": "Weather",
+      "horizon": 96,
+      "paper": {
+        "mse": 0.166,
+        "mse_std": 0.002,
+        "mae": 0.208,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.16936826170466723,
+        "mae": 0.21079819438581676,
+        "num_samples": 10444
+      }
+    },
+    {
+      "dataset": "Weather",
+      "horizon": 192,
+      "paper": {
+        "mse": 0.217,
+        "mse_std": 0.003,
+        "mae": 0.253,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.22132642653557985,
+        "mae": 0.2562225880796125,
+        "num_samples": 10348
+      }
+    },
+    {
+      "dataset": "Weather",
+      "horizon": 336,
+      "paper": {
+        "mse": 0.282,
+        "mse_std": 0.001,
+        "mae": 0.3,
+        "mae_std": 0.001
+      },
+      "actual": {
+        "mse": 0.27913394174894507,
+        "mae": 0.2992658492620203,
+        "num_samples": 10204
+      }
+    },
+    {
+      "dataset": "Weather",
+      "horizon": 720,
+      "paper": {
+        "mse": 0.356,
+        "mse_std": 0.002,
+        "mae": 0.351,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.35916436074221936,
+        "mae": 0.3505555942684958,
+        "num_samples": 9820
+      }
+    },
+    {
+      "dataset": "PEMS03",
+      "horizon": 12,
+      "paper": {
+        "mse": 0.064,
+        "mse_std": 0.002,
+        "mae": 0.165,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.06811817753787978,
+        "mae": 0.17165242771617162,
+        "num_samples": 5135
+      }
+    },
+    {
+      "dataset": "PEMS03",
+      "horizon": 24,
+      "paper": {
+        "mse": 0.083,
+        "mse_std": 0.002,
+        "mae": 0.188,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.0857430070888803,
+        "mae": 0.19143198063753789,
+        "num_samples": 5123
+      }
+    },
+    {
+      "dataset": "PEMS03",
+      "horizon": 96,
+      "paper": {
+        "mse": 0.156,
+        "mse_std": 0.001,
+        "mae": 0.264,
+        "mae_std": 0.001
+      },
+      "actual": {
+        "mse": 0.15666656146555036,
+        "mae": 0.2670704602451755,
+        "num_samples": 5051
+      }
+    },
+    {
+      "dataset": "PEMS04",
+      "horizon": 12,
+      "paper": {
+        "mse": 0.074,
+        "mse_std": 0.0,
+        "mae": 0.176,
+        "mae_std": 0.0
+      },
+      "actual": {
+        "mse": 0.07383241907739842,
+        "mae": 0.17509555345896818,
+        "num_samples": 3292
+      }
+    },
+    {
+      "dataset": "PEMS04",
+      "horizon": 24,
+      "paper": {
+        "mse": 0.088,
+        "mse_std": 0.0,
+        "mae": 0.194,
+        "mae_std": 0.0
+      },
+      "actual": {
+        "mse": 0.08854287718309135,
+        "mae": 0.1935544291647469,
+        "num_samples": 3280
+      }
+    },
+    {
+      "dataset": "PEMS04",
+      "horizon": 96,
+      "paper": {
+        "mse": 0.135,
+        "mse_std": 0.003,
+        "mae": 0.244,
+        "mae_std": 0.003
+      },
+      "actual": {
+        "mse": 0.13800285994412,
+        "mae": 0.24479872025456512,
+        "num_samples": 3208
+      }
+    },
+    {
+      "dataset": "PEMS07",
+      "horizon": 12,
+      "paper": {
+        "mse": 0.057,
+        "mse_std": 0.0,
+        "mae": 0.152,
+        "mae_std": 0.0
+      },
+      "actual": {
+        "mse": 0.057669547957907345,
+        "mae": 0.15121987146692356,
+        "num_samples": 5538
+      }
+    },
+    {
+      "dataset": "PEMS07",
+      "horizon": 48,
+      "paper": {
+        "mse": 0.096,
+        "mse_std": 0.002,
+        "mae": 0.195,
+        "mae_std": 0.002
+      },
+      "actual": {
+        "mse": 0.10069303174196093,
+        "mae": 0.2019289775745776,
+        "num_samples": 5502
+      }
+    }
+  ]
+}

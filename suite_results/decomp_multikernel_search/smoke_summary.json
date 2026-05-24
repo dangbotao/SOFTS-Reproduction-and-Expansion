@@ -1,0 +1,75 @@
+{
+  "suite": "ett_stage2",
+  "phase": "smoke",
+  "generated_at": "2026-05-07T04:54:57Z",
+  "completed_specs": 20,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_linear_gated",
+      "scheme_label": "Decomposition + Linear Trend + Gated-STAR",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4128560965290099,
+      "avg_mae": 0.4244709631570456,
+      "avg_rel_mse_improvement": 0.013379081466099094,
+      "avg_rel_mae_improvement": 0.011771180843927148,
+      "win_rate": 0.5,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_linear_gated_k97",
+      "scheme_label": "Decomp Linear Gated k97",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.41356435677143244,
+      "avg_mae": 0.42604619212094563,
+      "avg_rel_mse_improvement": 0.011718433527142885,
+      "avg_rel_mae_improvement": 0.00861625777415314,
+      "win_rate": 0.75,
+      "seed_std": 0.0,
+      "accepted": true
+    },
+    {
+      "scheme_key": "decomp_multikernel_linear_gated",
+      "scheme_label": "Decomp Multi-Kernel Linear Gated",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.41466493024130135,
+      "avg_mae": 0.42635745364505623,
+      "avg_rel_mse_improvement": 0.009045996798267788,
+      "avg_rel_mae_improvement": 0.007766776097499373,
+      "win_rate": 0.75,
+      "seed_std": 0.0,
+      "accepted": true
+    },
+    {
+      "scheme_key": "decomp_multikernel_linear",
+      "scheme_label": "Decomp Multi-Kernel Linear Trend",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4158655096969297,
+      "avg_mae": 0.426210877469407,
+      "avg_rel_mse_improvement": 0.006066998718312187,
+      "avg_rel_mae_improvement": 0.00798113978460155,
+      "win_rate": 0.25,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4184089474062474,
+      "avg_mae": 0.4298071048457719,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    }
+  ]
+}

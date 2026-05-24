@@ -1,0 +1,92 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_96', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=256, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2022, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\decomposition_etth1_h96_s2022.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spstocha_scdecompositio_sd2022_h8fda25a747>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8449
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.3713902
+	speed: 0.0873s/iter; left time: 454.0335s
+	iters: 200, epoch: 1 | loss: 0.4067346
+	speed: 0.0069s/iter; left time: 35.0330s
+Epoch: 1 cost time: 9.759771823883057
+Epoch: 1, Steps: 265 | Train Loss: 0.3856339 Vali Loss: 0.7021421 Test Loss: 0.4053534
+Validation loss decreased (inf --> 0.702142).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.2982601
+	speed: 0.2444s/iter; left time: 1206.2181s
+	iters: 200, epoch: 2 | loss: 0.2700892
+	speed: 0.0072s/iter; left time: 34.6665s
+Epoch: 2 cost time: 9.405806541442871
+Epoch: 2, Steps: 265 | Train Loss: 0.3520880 Vali Loss: 0.7178917 Test Loss: 0.4144922
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.2857836
+	speed: 0.2445s/iter; left time: 1142.0086s
+	iters: 200, epoch: 3 | loss: 0.3217200
+	speed: 0.0070s/iter; left time: 32.1821s
+Epoch: 3 cost time: 9.450725555419922
+Epoch: 3, Steps: 265 | Train Loss: 0.3435529 Vali Loss: 0.6900858 Test Loss: 0.3903513
+Validation loss decreased (0.702142 --> 0.690086).  Saving model ...
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3204226
+	speed: 0.2459s/iter; left time: 1083.5969s
+	iters: 200, epoch: 4 | loss: 0.3272820
+	speed: 0.0075s/iter; left time: 32.0862s
+Epoch: 4 cost time: 9.689682483673096
+Epoch: 4, Steps: 265 | Train Loss: 0.3347695 Vali Loss: 0.6893817 Test Loss: 0.3935156
+Validation loss decreased (0.690086 --> 0.689382).  Saving model ...
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.3176890
+	speed: 0.2424s/iter; left time: 1003.8429s
+	iters: 200, epoch: 5 | loss: 0.2997501
+	speed: 0.0074s/iter; left time: 29.7339s
+Epoch: 5 cost time: 9.613098621368408
+Epoch: 5, Steps: 265 | Train Loss: 0.3284084 Vali Loss: 0.7020102 Test Loss: 0.3883471
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00025606601717798207
+	iters: 100, epoch: 6 | loss: 0.2794252
+	speed: 0.2617s/iter; left time: 1014.5221s
+	iters: 200, epoch: 6 | loss: 0.3506514
+	speed: 0.0081s/iter; left time: 30.6777s
+Epoch: 6 cost time: 10.155158996582031
+Epoch: 6, Steps: 265 | Train Loss: 0.3216781 Vali Loss: 0.6782627 Test Loss: 0.3921950
+Validation loss decreased (0.689382 --> 0.678263).  Saving model ...
+Updating learning rate to 0.00023816778784387094
+	iters: 100, epoch: 7 | loss: 0.2837419
+	speed: 0.2511s/iter; left time: 906.5448s
+	iters: 200, epoch: 7 | loss: 0.2650934
+	speed: 0.0073s/iter; left time: 25.5065s
+Epoch: 7 cost time: 9.525123834609985
+Epoch: 7, Steps: 265 | Train Loss: 0.3148634 Vali Loss: 0.6770393 Test Loss: 0.3910884
+Validation loss decreased (0.678263 --> 0.677039).  Saving model ...
+Updating learning rate to 0.00021809857496093199
+	iters: 100, epoch: 8 | loss: 0.3438387
+	speed: 0.2459s/iter; left time: 822.8619s
+	iters: 200, epoch: 8 | loss: 0.3584810
+	speed: 0.0086s/iter; left time: 27.7804s
+Epoch: 8 cost time: 9.819308042526245
+Epoch: 8, Steps: 265 | Train Loss: 0.3086462 Vali Loss: 0.7105065 Test Loss: 0.3905526
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.0001963525491562421
+	iters: 100, epoch: 9 | loss: 0.2880878
+	speed: 0.2464s/iter; left time: 759.1762s
+	iters: 200, epoch: 9 | loss: 0.2780918
+	speed: 0.0070s/iter; left time: 20.8908s
+Epoch: 9 cost time: 9.791121006011963
+Epoch: 9, Steps: 265 | Train Loss: 0.3027665 Vali Loss: 0.6973425 Test Loss: 0.3937438
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00017346516975603462
+	iters: 100, epoch: 10 | loss: 0.3036580
+	speed: 0.2460s/iter; left time: 692.7634s
+	iters: 200, epoch: 10 | loss: 0.3391432
+	speed: 0.0071s/iter; left time: 19.3884s
+Epoch: 10 cost time: 9.48709225654602
+Epoch: 10, Steps: 265 | Train Loss: 0.2964581 Vali Loss: 0.7104283 Test Loss: 0.3961883
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spstocha_scdecompositio_sd2022_h8fda25a747<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.3910884388687367, mae:0.4098290294355293
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_96 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 96 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 256 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name decomposition --decomposition_mode moving_avg --seed 2022 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\decomposition_etth1_h96_s2022.json"
+

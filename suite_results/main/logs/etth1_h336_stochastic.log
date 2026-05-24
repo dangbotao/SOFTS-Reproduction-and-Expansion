@@ -1,0 +1,44 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\main\\metrics\\etth1_h336_stochastic.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_term_forecast_ETTh1_96_336_SOFTS_ETTh1_ftM_sl96_ll48_pl336_dm256_el1_dl1_df512_fc1_ebtimeF_dtTrue_Exp_imstar_spstochastic>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.4825616
+	speed: 0.1349s/iter; left time: 679.9380s
+	iters: 200, epoch: 1 | loss: 0.4419183
+	speed: 0.0065s/iter; left time: 32.1614s
+Epoch: 1 cost time: 13.75170111656189
+Epoch: 1, Steps: 257 | Train Loss: 0.5105479 Vali Loss: 1.2899792 Test Loss: 0.4791569
+Validation loss decreased (inf --> 1.289979).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.4588566
+	speed: 0.3622s/iter; left time: 1732.6716s
+	iters: 200, epoch: 2 | loss: 0.4160202
+	speed: 0.0069s/iter; left time: 32.1877s
+Epoch: 2 cost time: 13.129045963287354
+Epoch: 2, Steps: 257 | Train Loss: 0.4758759 Vali Loss: 1.2967850 Test Loss: 0.4911453
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4816055
+	speed: 0.3637s/iter; left time: 1646.6657s
+	iters: 200, epoch: 3 | loss: 0.4576982
+	speed: 0.0067s/iter; left time: 29.5800s
+Epoch: 3 cost time: 13.409001350402832
+Epoch: 3, Steps: 257 | Train Loss: 0.4620425 Vali Loss: 1.2948382 Test Loss: 0.4928348
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4504523
+	speed: 0.3630s/iter; left time: 1550.2156s
+	iters: 200, epoch: 4 | loss: 0.4770009
+	speed: 0.0065s/iter; left time: 27.1868s
+Epoch: 4 cost time: 13.257951021194458
+Epoch: 4, Steps: 257 | Train Loss: 0.4517373 Vali Loss: 1.2986044 Test Loss: 0.4866263
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_term_forecast_ETTh1_96_336_SOFTS_ETTh1_ftM_sl96_ll48_pl336_dm256_el1_dl1_df512_fc1_ebtimeF_dtTrue_Exp_imstar_spstochastic<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.4791568605042628, mae:0.4519137065396562
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --interaction_mode star --star_pooling stochastic --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\main\metrics\etth1_h336_stochastic.json"
+

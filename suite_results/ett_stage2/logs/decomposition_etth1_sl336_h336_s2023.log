@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_336_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=336, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', trend_embedding_mode='', seasonal_embedding_mode='', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', branch_fusion='sum', collect_diagnostics=False, num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage2\\metrics\\decomposition_etth1_sl336_h336_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth1336336_fm_sl336_ll48_pl336_dm256_el1_imstar_spstocha_scdecompositio_sd2023_ha41def536b>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7969
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.5404613
+	speed: 0.0875s/iter; left time: 428.8670s
+	iters: 200, epoch: 1 | loss: 0.4351294
+	speed: 0.0075s/iter; left time: 36.0920s
+Epoch: 1 cost time: 9.744134664535522
+Epoch: 1, Steps: 250 | Train Loss: 0.5036466 Vali Loss: 1.2651913 Test Loss: 0.4935295
+Validation loss decreased (inf --> 1.265191).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.4228804
+	speed: 0.2473s/iter; left time: 1150.3389s
+	iters: 200, epoch: 2 | loss: 0.4068673
+	speed: 0.0076s/iter; left time: 34.6234s
+Epoch: 2 cost time: 9.576301336288452
+Epoch: 2, Steps: 250 | Train Loss: 0.4266206 Vali Loss: 1.2612449 Test Loss: 0.5962602
+Validation loss decreased (1.265191 --> 1.261245).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.3553739
+	speed: 0.2432s/iter; left time: 1070.2159s
+	iters: 200, epoch: 3 | loss: 0.3845078
+	speed: 0.0077s/iter; left time: 33.2687s
+Epoch: 3 cost time: 9.475468635559082
+Epoch: 3, Steps: 250 | Train Loss: 0.3894094 Vali Loss: 1.3118184 Test Loss: 0.5858889
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3674669
+	speed: 0.2443s/iter; left time: 1014.0334s
+	iters: 200, epoch: 4 | loss: 0.3275815
+	speed: 0.0076s/iter; left time: 30.9324s
+Epoch: 4 cost time: 9.409502267837524
+Epoch: 4, Steps: 250 | Train Loss: 0.3487327 Vali Loss: 1.4571402 Test Loss: 0.5486439
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.2931404
+	speed: 0.2436s/iter; left time: 950.3438s
+	iters: 200, epoch: 5 | loss: 0.2782782
+	speed: 0.0076s/iter; left time: 28.7147s
+Epoch: 5 cost time: 9.495027542114258
+Epoch: 5, Steps: 250 | Train Loss: 0.3158998 Vali Loss: 1.4666388 Test Loss: 0.5970118
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth1336336_fm_sl336_ll48_pl336_dm256_el1_imstar_spstocha_scdecompositio_sd2023_ha41def536b<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.596260208277899, mae:0.5206666185720028
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --model_id ETTh1_336_336 --seq_len 336 --label_len 48 --pred_len 336 --scheme_name decomposition --decomposition_mode moving_avg --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage2\metrics\decomposition_etth1_sl336_h336_s2023.json"
+

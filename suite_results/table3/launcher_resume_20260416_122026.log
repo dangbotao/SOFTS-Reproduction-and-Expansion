@@ -1,0 +1,121 @@
+[skip] etth2_h96_ci -> existing success metrics
+[skip] etth2_h96_mean -> existing success metrics
+[skip] etth2_h96_max -> existing success metrics
+[skip] etth2_h96_weighted -> existing success metrics
+[skip] etth2_h96_stochastic -> existing success metrics
+[skip] etth2_h192_ci -> existing success metrics
+[skip] etth2_h192_mean -> existing success metrics
+[skip] etth2_h192_max -> existing success metrics
+[skip] etth2_h192_weighted -> existing success metrics
+[skip] etth2_h192_stochastic -> existing success metrics
+[skip] etth2_h336_ci -> existing success metrics
+[skip] etth2_h336_mean -> existing success metrics
+[skip] etth2_h336_max -> existing success metrics
+[skip] etth2_h336_weighted -> existing success metrics
+[skip] etth2_h336_stochastic -> existing success metrics
+[skip] etth2_h720_ci -> existing success metrics
+[skip] etth2_h720_mean -> existing success metrics
+[skip] etth2_h720_max -> existing success metrics
+[skip] etth2_h720_weighted -> existing success metrics
+[skip] etth2_h720_stochastic -> existing success metrics
+[skip] ecl_h96_ci -> existing success metrics
+[skip] ecl_h96_mean -> existing success metrics
+[skip] ecl_h96_max -> existing success metrics
+[skip] ecl_h96_weighted -> existing success metrics
+[skip] ecl_h96_stochastic -> existing success metrics
+[skip] ecl_h192_ci -> existing success metrics
+[skip] ecl_h192_mean -> existing success metrics
+[skip] ecl_h192_max -> existing success metrics
+[skip] ecl_h192_weighted -> existing success metrics
+[skip] ecl_h192_stochastic -> existing success metrics
+[skip] ecl_h336_ci -> existing success metrics
+[skip] ecl_h336_mean -> existing success metrics
+[skip] ecl_h336_max -> existing success metrics
+[skip] ecl_h336_weighted -> existing success metrics
+[skip] ecl_h336_stochastic -> existing success metrics
+[skip] ecl_h720_ci -> existing success metrics
+[skip] ecl_h720_mean -> existing success metrics
+[skip] ecl_h720_max -> existing success metrics
+[skip] ecl_h720_weighted -> existing success metrics
+[skip] ecl_h720_stochastic -> existing success metrics
+[skip] traffic_h96_ci -> existing success metrics
+[skip] traffic_h96_mean -> existing success metrics
+[skip] traffic_h96_max -> existing success metrics
+[skip] traffic_h96_weighted -> existing success metrics
+[skip] traffic_h96_stochastic -> existing success metrics
+[skip] traffic_h192_ci -> existing success metrics
+[skip] traffic_h192_mean -> existing success metrics
+[skip] traffic_h192_max -> existing success metrics
+[skip] traffic_h192_weighted -> existing success metrics
+[skip] traffic_h192_stochastic -> existing success metrics
+[skip] traffic_h336_ci -> existing success metrics
+[skip] traffic_h336_mean -> existing success metrics
+[skip] traffic_h336_max -> existing success metrics
+[skip] traffic_h336_weighted -> existing success metrics
+[skip] traffic_h336_stochastic -> existing success metrics
+[skip] traffic_h720_ci -> existing success metrics
+[skip] traffic_h720_mean -> existing success metrics
+[skip] traffic_h720_max -> existing success metrics
+[skip] traffic_h720_weighted -> existing success metrics
+[skip] traffic_h720_stochastic -> existing success metrics
+[skip] weather_h96_ci -> existing success metrics
+[skip] weather_h96_mean -> existing success metrics
+[skip] weather_h96_max -> existing success metrics
+[skip] weather_h96_weighted -> existing success metrics
+[skip] weather_h96_stochastic -> existing success metrics
+[skip] weather_h192_ci -> existing success metrics
+[skip] weather_h192_mean -> existing success metrics
+[skip] weather_h192_max -> existing success metrics
+[skip] weather_h192_weighted -> existing success metrics
+[skip] weather_h192_stochastic -> existing success metrics
+[skip] weather_h336_ci -> existing success metrics
+[skip] weather_h336_mean -> existing success metrics
+[skip] weather_h336_max -> existing success metrics
+[skip] weather_h336_weighted -> existing success metrics
+[skip] weather_h336_stochastic -> existing success metrics
+[skip] weather_h720_ci -> existing success metrics
+[skip] weather_h720_mean -> existing success metrics
+[skip] weather_h720_max -> existing success metrics
+[skip] weather_h720_weighted -> existing success metrics
+[skip] weather_h720_stochastic -> existing success metrics
+[skip] solar_h96_ci -> existing success metrics
+[skip] solar_h96_mean -> existing success metrics
+[skip] solar_h96_max -> existing success metrics
+[skip] solar_h96_weighted -> existing success metrics
+[skip] solar_h96_stochastic -> existing success metrics
+[skip] solar_h192_ci -> existing success metrics
+[skip] solar_h192_mean -> existing success metrics
+[skip] solar_h192_max -> existing success metrics
+[skip] solar_h192_weighted -> existing success metrics
+[skip] solar_h192_stochastic -> existing success metrics
+[skip] solar_h336_ci -> existing success metrics
+[skip] solar_h336_mean -> existing success metrics
+[skip] solar_h336_max -> existing success metrics
+[skip] solar_h336_weighted -> existing success metrics
+[skip] solar_h336_stochastic -> existing success metrics
+[skip] solar_h720_ci -> existing success metrics
+[skip] solar_h720_mean -> existing success metrics
+[skip] solar_h720_max -> existing success metrics
+[done] solar_h720_weighted (535.2s)
+[done] solar_h720_stochastic (539.1s)
+[done] pems04_h12_ci (889.8s)
+[done] pems04_h12_mean (1116.4s)
+[done] pems04_h12_max (783.3s)
+[done] pems04_h12_weighted (958.5s)
+[done] pems04_h12_stochastic (1130.6s)
+[done] pems04_h24_ci (796.0s)
+[done] pems04_h24_mean (999.3s)
+[done] pems04_h24_max (903.3s)
+[done] pems04_h24_weighted (894.9s)
+[done] pems04_h24_stochastic (1159.9s)
+[done] pems04_h48_ci (537.3s)
+[done] pems04_h48_mean (1107.4s)
+[done] pems04_h48_max (766.7s)
+[done] pems04_h48_weighted (935.5s)
+[done] pems04_h48_stochastic (1144.8s)
+[done] pems04_h96_ci (689.5s)
+[done] pems04_h96_mean (1019.9s)
+[done] pems04_h96_max (687.0s)
+[done] pems04_h96_weighted (928.0s)
+[done] pems04_h96_stochastic (1148.1s)
+Suite table3 finished: success=22, failed=0, skipped=98. Summary: suite_results/table3/summary.md

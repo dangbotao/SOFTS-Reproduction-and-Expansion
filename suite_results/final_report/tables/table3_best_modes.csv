@@ -1,0 +1,7 @@
+dataset,mode_label_actual,actual_mse,actual_mae,mode_label_paper,paper_mse,paper_mae,match
+ECL,Stochastic,0.1748882630180971,0.26546402635741495,Stochastic,0.174,0.264,True
+ETTh2,Stochastic,0.37923096675954693,0.40432343057960063,Stochastic,0.373,0.4,True
+PEMS04,Stochastic,0.10280015732072922,0.20809530885071853,Stochastic,0.102,0.208,True
+Solar,Mean,0.2279233221567858,0.256774871138842,Stochastic,0.229,0.256,False
+Traffic,Stochastic,0.40926466395164984,0.26718479806977713,Max,0.406,0.271,False
+Weather,Weighted,0.2560909919443102,0.2781820790618746,Stochastic,0.255,0.278,False

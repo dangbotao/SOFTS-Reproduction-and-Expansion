@@ -1,0 +1,88 @@
+{
+  "suite": "ett_stage2",
+  "phase": "smoke",
+  "generated_at": "2026-05-07T04:40:31Z",
+  "completed_specs": 24,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_linear_trend",
+      "scheme_label": "Decomposition + Linear Trend",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.41207709152453814,
+      "avg_mae": 0.4235450419123087,
+      "avg_rel_mse_improvement": 0.015122404878837894,
+      "avg_rel_mae_improvement": 0.013821940544023506,
+      "win_rate": 0.25,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_linear_gated_k97",
+      "scheme_label": "Decomp Linear Gated k97",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.41356435677143244,
+      "avg_mae": 0.42604619212094563,
+      "avg_rel_mse_improvement": 0.011718433527142885,
+      "avg_rel_mae_improvement": 0.00861625777415314,
+      "win_rate": 0.75,
+      "seed_std": 0.0,
+      "accepted": true
+    },
+    {
+      "scheme_key": "decomp_linear_gated_k49",
+      "scheme_label": "Decomp Linear Gated k49",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4150214686420533,
+      "avg_mae": 0.42649585243649407,
+      "avg_rel_mse_improvement": 0.00823695013504692,
+      "avg_rel_mae_improvement": 0.007441711156184461,
+      "win_rate": 0.75,
+      "seed_std": 0.0,
+      "accepted": true
+    },
+    {
+      "scheme_key": "decomp_linear_trend_k97",
+      "scheme_label": "Decomp Linear Trend k97",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.41507734432421456,
+      "avg_mae": 0.42577359136182846,
+      "avg_rel_mse_improvement": 0.007901106814916365,
+      "avg_rel_mae_improvement": 0.009090390127610783,
+      "win_rate": 0.75,
+      "seed_std": 0.0,
+      "accepted": true
+    },
+    {
+      "scheme_key": "decomp_linear_trend_k49",
+      "scheme_label": "Decomp Linear Trend k49",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4172626205442267,
+      "avg_mae": 0.42717503217528363,
+      "avg_rel_mse_improvement": 0.0027408089144742294,
+      "avg_rel_mae_improvement": 0.005669867283193034,
+      "win_rate": 0.25,
+      "seed_std": 0.0,
+      "accepted": false
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 4,
+      "expected_tasks": 4,
+      "avg_mse": 0.4184089474062474,
+      "avg_mae": 0.4298071048457719,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    }
+  ]
+}

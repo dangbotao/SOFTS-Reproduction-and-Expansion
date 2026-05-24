@@ -1,0 +1,1 @@
+-u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\tools\run_ett_stage2.py" --phase full --resume --output-root "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage2" --python-executable "D:\deep learning\envs\5020\python.exe"

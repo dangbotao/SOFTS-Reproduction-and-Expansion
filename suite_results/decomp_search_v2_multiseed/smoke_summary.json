@@ -1,0 +1,62 @@
+{
+  "suite": "ett_stage2",
+  "phase": "smoke",
+  "generated_at": "2026-05-07T04:34:23Z",
+  "completed_specs": 48,
+  "failed_specs": [],
+  "missing_specs": [],
+  "rows": [
+    {
+      "scheme_key": "decomp_linear_gated",
+      "scheme_label": "Decomposition + Linear Trend + Gated-STAR",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.4142486115410154,
+      "avg_mae": 0.42509251485706845,
+      "avg_rel_mse_improvement": 0.008764369245822466,
+      "avg_rel_mae_improvement": 0.007714350970369606,
+      "win_rate": 0.3333333333333333,
+      "seed_std": 0.004237164319883122,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_linear_gated_k49",
+      "scheme_label": "Decomp Linear Gated k49",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.41455527713560375,
+      "avg_mae": 0.4259615202109524,
+      "avg_rel_mse_improvement": 0.00796801327674987,
+      "avg_rel_mae_improvement": 0.005906683182854702,
+      "win_rate": 0.5,
+      "seed_std": 0.0016930548325213184,
+      "accepted": false
+    },
+    {
+      "scheme_key": "decomp_linear_seasonal_gated",
+      "scheme_label": "Decomp Linear Seasonal-Gated",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.415161704257215,
+      "avg_mae": 0.4255749816965898,
+      "avg_rel_mse_improvement": 0.00663482867369932,
+      "avg_rel_mae_improvement": 0.006590303672189641,
+      "win_rate": 0.3333333333333333,
+      "seed_std": 0.004273784420673012,
+      "accepted": false
+    },
+    {
+      "scheme_key": "original",
+      "scheme_label": "Original SOFTS",
+      "completed_tasks": 12,
+      "expected_tasks": 12,
+      "avg_mse": 0.4178589289053627,
+      "avg_mae": 0.4286342211868493,
+      "avg_rel_mse_improvement": 0.0,
+      "avg_rel_mae_improvement": 0.0,
+      "win_rate": 0.0,
+      "seed_std": 0.0,
+      "accepted": false
+    }
+  ]
+}

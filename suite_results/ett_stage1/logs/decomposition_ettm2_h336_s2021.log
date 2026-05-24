@@ -1,0 +1,108 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm2_96_336', model='SOFTS', data='ETTm2', root_path='./dataset/ETT-small/', data_path='ETTm2.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\decomposition_ettm2_h336_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_ettm2_ettm296336_fm_sl96_ll48_pl336_dm256_el2_imstar_spstocha_scdecompositio_sd2021_h6caa1e235d>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 34129
+val 11185
+test 11185
+	iters: 100, epoch: 1 | loss: 0.4277594
+	speed: 0.1725s/iter; left time: 3664.1243s
+	iters: 200, epoch: 1 | loss: 0.2827295
+	speed: 0.0230s/iter; left time: 485.8152s
+	iters: 300, epoch: 1 | loss: 0.4074868
+	speed: 0.0228s/iter; left time: 480.6074s
+	iters: 400, epoch: 1 | loss: 0.2843258
+	speed: 0.0237s/iter; left time: 497.2503s
+	iters: 500, epoch: 1 | loss: 0.2539163
+	speed: 0.0237s/iter; left time: 493.7126s
+	iters: 600, epoch: 1 | loss: 0.4023832
+	speed: 0.0238s/iter; left time: 493.4775s
+	iters: 700, epoch: 1 | loss: 0.4712189
+	speed: 0.0240s/iter; left time: 494.3556s
+	iters: 800, epoch: 1 | loss: 0.1622666
+	speed: 0.0232s/iter; left time: 476.2445s
+	iters: 900, epoch: 1 | loss: 0.5247244
+	speed: 0.0239s/iter; left time: 489.0740s
+	iters: 1000, epoch: 1 | loss: 0.3834794
+	speed: 0.0244s/iter; left time: 495.7408s
+Epoch: 1 cost time: 39.488540172576904
+Epoch: 1, Steps: 1067 | Train Loss: 0.4295043 Vali Loss: 0.2212076 Test Loss: 0.3041586
+Validation loss decreased (inf --> 0.221208).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.3346208
+	speed: 0.5132s/iter; left time: 10354.2244s
+	iters: 200, epoch: 2 | loss: 0.2971820
+	speed: 0.0227s/iter; left time: 456.2917s
+	iters: 300, epoch: 2 | loss: 0.3087025
+	speed: 0.0225s/iter; left time: 450.3662s
+	iters: 400, epoch: 2 | loss: 0.3987422
+	speed: 0.0220s/iter; left time: 438.1204s
+	iters: 500, epoch: 2 | loss: 0.3979868
+	speed: 0.0231s/iter; left time: 456.1419s
+	iters: 600, epoch: 2 | loss: 0.3661896
+	speed: 0.0226s/iter; left time: 444.6207s
+	iters: 700, epoch: 2 | loss: 0.4490413
+	speed: 0.0227s/iter; left time: 443.9207s
+	iters: 800, epoch: 2 | loss: 0.4211779
+	speed: 0.0233s/iter; left time: 452.9402s
+	iters: 900, epoch: 2 | loss: 0.3376319
+	speed: 0.0230s/iter; left time: 446.5056s
+	iters: 1000, epoch: 2 | loss: 0.5434029
+	speed: 0.0236s/iter; left time: 454.3880s
+Epoch: 2 cost time: 37.31373071670532
+Epoch: 2, Steps: 1067 | Train Loss: 0.3876690 Vali Loss: 0.2223914 Test Loss: 0.3054672
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.3242252
+	speed: 0.5200s/iter; left time: 9934.6959s
+	iters: 200, epoch: 3 | loss: 0.3275862
+	speed: 0.0230s/iter; left time: 436.8651s
+	iters: 300, epoch: 3 | loss: 0.3024946
+	speed: 0.0236s/iter; left time: 445.6158s
+	iters: 400, epoch: 3 | loss: 0.1900839
+	speed: 0.0239s/iter; left time: 449.2383s
+	iters: 500, epoch: 3 | loss: 0.4676751
+	speed: 0.0243s/iter; left time: 453.8292s
+	iters: 600, epoch: 3 | loss: 0.2874816
+	speed: 0.0243s/iter; left time: 452.8638s
+	iters: 700, epoch: 3 | loss: 0.2272241
+	speed: 0.0244s/iter; left time: 452.0508s
+	iters: 800, epoch: 3 | loss: 0.5270305
+	speed: 0.0245s/iter; left time: 451.4735s
+	iters: 900, epoch: 3 | loss: 0.3487742
+	speed: 0.0254s/iter; left time: 465.3216s
+	iters: 1000, epoch: 3 | loss: 0.2263119
+	speed: 0.0251s/iter; left time: 456.8321s
+Epoch: 3 cost time: 39.59989929199219
+Epoch: 3, Steps: 1067 | Train Loss: 0.3464351 Vali Loss: 0.2481123 Test Loss: 0.3400938
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.3406920
+	speed: 0.5346s/iter; left time: 9643.7707s
+	iters: 200, epoch: 4 | loss: 0.2233983
+	speed: 0.0226s/iter; left time: 405.4767s
+	iters: 300, epoch: 4 | loss: 0.2333503
+	speed: 0.0229s/iter; left time: 407.6692s
+	iters: 400, epoch: 4 | loss: 0.2608991
+	speed: 0.0232s/iter; left time: 411.3458s
+	iters: 500, epoch: 4 | loss: 0.2288177
+	speed: 0.0235s/iter; left time: 415.2069s
+	iters: 600, epoch: 4 | loss: 0.2358972
+	speed: 0.0230s/iter; left time: 402.9382s
+	iters: 700, epoch: 4 | loss: 0.2796339
+	speed: 0.0233s/iter; left time: 407.0544s
+	iters: 800, epoch: 4 | loss: 0.2140899
+	speed: 0.0236s/iter; left time: 408.8522s
+	iters: 900, epoch: 4 | loss: 0.3622341
+	speed: 0.0234s/iter; left time: 403.2269s
+	iters: 1000, epoch: 4 | loss: 0.1932006
+	speed: 0.0235s/iter; left time: 403.5672s
+Epoch: 4 cost time: 38.33901786804199
+Epoch: 4, Steps: 1067 | Train Loss: 0.3067283 Vali Loss: 0.2467007 Test Loss: 0.3204266
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_ettm2_ettm296336_fm_sl96_ll48_pl336_dm256_el2_imstar_spstocha_scdecompositio_sd2021_h6caa1e235d<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11185
+mse:0.30415856028754207, mae:0.34507072976938996
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm2.csv --model_id ETTm2_96_336 --model SOFTS --data ETTm2 --features M --seq_len 96 --pred_len 336 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 128 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name decomposition --decomposition_mode moving_avg --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\decomposition_ettm2_h336_s2021.json"
+

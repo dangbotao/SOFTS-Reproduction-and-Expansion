@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_336', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=512, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomposition', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2023, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\decomposition_etth1_h336_s2023.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scdecompositio_sd2023_h2bd9a9cdef>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8209
+val 2545
+test 2545
+	iters: 100, epoch: 1 | loss: 0.4291969
+	speed: 0.0869s/iter; left time: 438.1020s
+	iters: 200, epoch: 1 | loss: 0.4685472
+	speed: 0.0089s/iter; left time: 43.7741s
+Epoch: 1 cost time: 10.010774612426758
+Epoch: 1, Steps: 257 | Train Loss: 0.5156737 Vali Loss: 1.2927297 Test Loss: 0.4924889
+Validation loss decreased (inf --> 1.292730).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.5915852
+	speed: 0.2430s/iter; left time: 1162.3916s
+	iters: 200, epoch: 2 | loss: 0.4511492
+	speed: 0.0088s/iter; left time: 41.1724s
+Epoch: 2 cost time: 9.728675127029419
+Epoch: 2, Steps: 257 | Train Loss: 0.4750975 Vali Loss: 1.2871116 Test Loss: 0.4858476
+Validation loss decreased (1.292730 --> 1.287112).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.4243501
+	speed: 0.2396s/iter; left time: 1084.8889s
+	iters: 200, epoch: 3 | loss: 0.4614833
+	speed: 0.0085s/iter; left time: 37.8248s
+Epoch: 3 cost time: 9.458663702011108
+Epoch: 3, Steps: 257 | Train Loss: 0.4621142 Vali Loss: 1.2927142 Test Loss: 0.4893478
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.4835413
+	speed: 0.2390s/iter; left time: 1020.6740s
+	iters: 200, epoch: 4 | loss: 0.4767044
+	speed: 0.0075s/iter; left time: 31.1548s
+Epoch: 4 cost time: 9.27400016784668
+Epoch: 4, Steps: 257 | Train Loss: 0.4499674 Vali Loss: 1.3117380 Test Loss: 0.4849049
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.4190805
+	speed: 0.2644s/iter; left time: 1060.9075s
+	iters: 200, epoch: 5 | loss: 0.5307961
+	speed: 0.0094s/iter; left time: 36.5946s
+Epoch: 5 cost time: 11.177442073822021
+Epoch: 5, Steps: 257 | Train Loss: 0.4392021 Vali Loss: 1.3088989 Test Loss: 0.4883005
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth196336_fm_sl96_ll48_pl336_dm256_el1_imstar_spstocha_scdecompositio_sd2023_h2bd9a9cdef<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2545
+mse:0.48584757605329715, mae:0.4595975909111308
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_336 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 336 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 512 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name decomposition --decomposition_mode moving_avg --seed 2023 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\decomposition_etth1_h336_s2023.json"
+

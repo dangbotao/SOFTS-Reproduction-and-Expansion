@@ -1,0 +1,52 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTh1_96_96', model='SOFTS', data='ETTh1', root_path='./dataset/ETT-small/', data_path='ETTh1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=96, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=256, d_core=256, e_layers=1, d_layers=1, d_ff=256, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='expectation', scheme_name='consistent_pooling', embedding_mode='single', patch_sizes='', gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='none', num_workers=4, itr=1, train_epochs=20, batch_size=32, patience=3, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage1\\metrics\\consistent_pooling_etth1_h96_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spexpect_scconsistentpo_sd2021_h7a13af7fab>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 8449
+val 2785
+test 2785
+	iters: 100, epoch: 1 | loss: 0.4162166
+	speed: 0.0885s/iter; left time: 460.3925s
+	iters: 200, epoch: 1 | loss: 0.4382426
+	speed: 0.0045s/iter; left time: 22.9867s
+Epoch: 1 cost time: 9.395687103271484
+Epoch: 1, Steps: 265 | Train Loss: 0.3779965 Vali Loss: 0.7062804 Test Loss: 0.3925349
+Validation loss decreased (inf --> 0.706280).  Saving model ...
+Updating learning rate to 0.00029815325108927063
+	iters: 100, epoch: 2 | loss: 0.3074554
+	speed: 0.2435s/iter; left time: 1201.6775s
+	iters: 200, epoch: 2 | loss: 0.3946631
+	speed: 0.0048s/iter; left time: 22.9718s
+Epoch: 2 cost time: 8.972411394119263
+Epoch: 2, Steps: 265 | Train Loss: 0.3433697 Vali Loss: 0.6871270 Test Loss: 0.3966936
+Validation loss decreased (0.706280 --> 0.687127).  Saving model ...
+Updating learning rate to 0.00029265847744427303
+	iters: 100, epoch: 3 | loss: 0.3148108
+	speed: 0.2428s/iter; left time: 1134.1355s
+	iters: 200, epoch: 3 | loss: 0.3073873
+	speed: 0.0044s/iter; left time: 20.3399s
+Epoch: 3 cost time: 8.878295421600342
+Epoch: 3, Steps: 265 | Train Loss: 0.3278205 Vali Loss: 0.6999456 Test Loss: 0.3983516
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 0.00028365097862825513
+	iters: 100, epoch: 4 | loss: 0.2966803
+	speed: 0.2404s/iter; left time: 1059.1187s
+	iters: 200, epoch: 4 | loss: 0.2591285
+	speed: 0.0043s/iter; left time: 18.5436s
+Epoch: 4 cost time: 8.909506559371948
+Epoch: 4, Steps: 265 | Train Loss: 0.3122651 Vali Loss: 0.7095972 Test Loss: 0.4060577
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 0.0002713525491562421
+	iters: 100, epoch: 5 | loss: 0.3132250
+	speed: 0.2436s/iter; left time: 1008.8399s
+	iters: 200, epoch: 5 | loss: 0.2983231
+	speed: 0.0045s/iter; left time: 18.0619s
+Epoch: 5 cost time: 8.9658682346344
+Epoch: 5, Steps: 265 | Train Loss: 0.2921289 Vali Loss: 0.7470122 Test Loss: 0.4718170
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_softs_etth1_etth19696_fm_sl96_ll48_pl96_dm256_el1_imstar_spexpect_scconsistentpo_sd2021_h7a13af7fab<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2785
+mse:0.39669364902660703, mae:0.4106815072642623
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTh1.csv --model_id ETTh1_96_96 --model SOFTS --data ETTh1 --features M --seq_len 96 --pred_len 96 --e_layers 1 --enc_in 7 --dec_in 7 --c_out 7 --d_model 256 --d_core 256 --d_ff 256 --learning_rate 0.0003 --lradj cosine --train_epochs 20 --patience 3 --des Exp --itr 1 --scheme_name consistent_pooling --star_pooling expectation --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage1\metrics\consistent_pooling_etth1_h96_s2021.json"
+

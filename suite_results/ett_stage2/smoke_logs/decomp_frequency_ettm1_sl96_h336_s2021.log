@@ -1,0 +1,58 @@
+Args in experiment:
+Namespace(task_name='long_term_forecast', is_training=1, model_id='ETTm1_96_336', model='SOFTS', data='ETTm1', root_path='./dataset/ETT-small/', data_path='ETTm1.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=96, label_len=48, pred_len=336, seasonal_patterns='Monthly', enc_in=7, dec_in=7, c_out=7, d_model=128, d_core=64, e_layers=2, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.0, embed='timeF', activation='gelu', output_attention=False, attention_type='full', use_norm=True, interaction_mode='star', star_pooling='stochastic', scheme_name='decomp_frequency', embedding_mode='single', trend_embedding_mode='single', seasonal_embedding_mode='frequency_summary', patch_sizes='', freq_topk=4, temporal_hidden_dim=32, temporal_pool_bins=8, gate_mode='none', gate_groups=1, num_cores=1, core_topk=0, hierarchical_groups=1, depth_aggregation='last', decomposition_mode='moving_avg', branch_fusion='sum', collect_diagnostics=False, num_workers=0, itr=1, train_epochs=1, batch_size=16, patience=1, learning_rate=0.0003, des='Exp', loss='MSE', lradj='cosine', use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=False, devices='0,1,2,3', seed=2021, save_model=False, metrics_path='D:\\deep learning\\project\\Time-Series-Library-main\\suite_results\\ett_stage2\\smoke_metrics\\decomp_frequency_ettm1_sl96_h336_s2021.json')
+Use GPU: cuda:0
+>>>>>>>start training : long_softs_ettm1_ettm196336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scdecompfreque_sd2021_h8e2a3f975e>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 34129
+val 11185
+test 11185
+	iters: 100, epoch: 1 | loss: 0.4074840
+	speed: 0.0227s/iter; left time: 46.2389s
+	iters: 200, epoch: 1 | loss: 0.3834311
+	speed: 0.0116s/iter; left time: 22.4825s
+	iters: 300, epoch: 1 | loss: 0.3682629
+	speed: 0.0118s/iter; left time: 21.6528s
+	iters: 400, epoch: 1 | loss: 0.3895383
+	speed: 0.0122s/iter; left time: 21.1494s
+	iters: 500, epoch: 1 | loss: 0.3076173
+	speed: 0.0115s/iter; left time: 18.7712s
+	iters: 600, epoch: 1 | loss: 0.4120758
+	speed: 0.0114s/iter; left time: 17.4563s
+	iters: 700, epoch: 1 | loss: 0.4831958
+	speed: 0.0116s/iter; left time: 16.6160s
+	iters: 800, epoch: 1 | loss: 0.4855066
+	speed: 0.0112s/iter; left time: 15.0036s
+	iters: 900, epoch: 1 | loss: 0.4278882
+	speed: 0.0112s/iter; left time: 13.8366s
+	iters: 1000, epoch: 1 | loss: 0.3475301
+	speed: 0.0113s/iter; left time: 12.8683s
+	iters: 1100, epoch: 1 | loss: 0.3526329
+	speed: 0.0113s/iter; left time: 11.6790s
+	iters: 1200, epoch: 1 | loss: 0.4767813
+	speed: 0.0114s/iter; left time: 10.6510s
+	iters: 1300, epoch: 1 | loss: 0.3297185
+	speed: 0.0113s/iter; left time: 9.4633s
+	iters: 1400, epoch: 1 | loss: 0.4294772
+	speed: 0.0112s/iter; left time: 8.2209s
+	iters: 1500, epoch: 1 | loss: 0.4857584
+	speed: 0.0114s/iter; left time: 7.2398s
+	iters: 1600, epoch: 1 | loss: 0.3203442
+	speed: 0.0115s/iter; left time: 6.1554s
+	iters: 1700, epoch: 1 | loss: 0.2751831
+	speed: 0.0112s/iter; left time: 4.8750s
+	iters: 1800, epoch: 1 | loss: 0.3353513
+	speed: 0.0115s/iter; left time: 3.8613s
+	iters: 1900, epoch: 1 | loss: 0.4479205
+	speed: 0.0113s/iter; left time: 2.6533s
+	iters: 2000, epoch: 1 | loss: 0.4735179
+	speed: 0.0113s/iter; left time: 1.5283s
+	iters: 2100, epoch: 1 | loss: 0.4655460
+	speed: 0.0114s/iter; left time: 0.3991s
+Epoch: 1 cost time: 24.809566974639893
+Epoch: 1, Steps: 2134 | Train Loss: 0.4025215 Vali Loss: 0.6780731 Test Loss: 0.4102124
+Validation loss decreased (inf --> 0.678073).  Saving model ...
+Updating learning rate to 0.0
+>>>>>>>testing : long_softs_ettm1_ettm196336_fm_sl96_ll48_pl336_dm128_el2_imstar_spstocha_scdecompfreque_sd2021_h8e2a3f975e<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 11185
+mse:0.41021236110916615, mae:0.4119586692146281
+"D:\deep learning\envs\5020\python.exe" -u "D:\deep learning\project\Time-Series-Library-main\SOFTS-main\run.py" --task_name long_term_forecast --is_training 1 --root_path ./dataset/ETT-small/ --data_path ETTm1.csv --model_id ETTm1_96_336 --model SOFTS --data ETTm1 --features M --seq_len 96 --pred_len 336 --e_layers 2 --enc_in 7 --dec_in 7 --c_out 7 --d_model 128 --d_core 64 --d_ff 128 --batch_size 16 --learning_rate 0.0003 --train_epochs 50 --lradj cosine --des Exp --itr 1 --model_id ETTm1_96_336 --seq_len 96 --label_len 48 --pred_len 336 --train_epochs 1 --patience 1 --num_workers 0 --scheme_name decomp_frequency --decomposition_mode moving_avg --trend_embedding_mode single --seasonal_embedding_mode frequency_summary --seed 2021 --metrics_path "D:\deep learning\project\Time-Series-Library-main\suite_results\ett_stage2\smoke_metrics\decomp_frequency_ettm1_sl96_h336_s2021.json"
+
